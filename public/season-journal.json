@@ -5835,27 +5835,29 @@
    "publicPctA": 0
   },
   "CFB|USC @ UCLA": {
+   "final": true,
    "sport": "CFB",
    "matchup": "USC @ UCLA",
    "sideA": "USC",
    "sideB": "UCLA",
-   "lines": {
-    "SBD": {
-     "value": -4,
-     "open": -6
-    },
-    "CBS": {
-     "value": -3.5,
-     "open": -10.5
-    }
-   },
    "conferences": [
     "Big Ten",
     "Big Ten"
    ],
    "ranked": true,
    "kickoffTs": 1795897800000,
-   "publicPctA": 35.8
+   "score": {
+    "a": 45,
+    "b": 10
+   },
+   "openAvg": -8.25,
+   "closeAvg": -3.75,
+   "publicPctA": 35.8,
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "sharpSide": "UCLA",
+   "result": "loss"
   },
   "CFB|AUB @ ALA": {
    "sport": "CFB",
@@ -17617,7 +17619,7 @@
    "sideB": "FRESNO",
    "lines": {
     "CBS": {
-     "value": 2.5,
+     "value": 1.5,
      "open": 1
     },
     "SBD": {
@@ -17627,7 +17629,7 @@
    },
    "conferences": [],
    "kickoffTs": 1795921200000,
-   "publicPctA": 51.7
+   "publicPctA": 60.1
   },
   "CFB|BC @ DUKE": {
    "final": true,
@@ -20796,18 +20798,18 @@
    "sideB": "COLOST",
    "lines": {
     "CBS": {
-     "value": -21,
+     "value": -21.5,
      "open": -21.5
     },
     "SBD": {
-     "value": -21.5,
+     "value": -23,
      "open": -21
     }
    },
    "conferences": [],
    "ranked": true,
    "kickoffTs": 1795906800000,
-   "publicPctA": 69.9
+   "publicPctA": 64.8
   },
   "CFB|SAMST @ JAXST": {
    "sport": "CFB",
@@ -28264,27 +28266,29 @@
    "publicPctA": 0
   },
   "CFB|DUKE @ WAKE": {
+   "final": true,
    "sport": "CFB",
    "matchup": "DUKE @ WAKE",
    "sideA": "DUKE",
    "sideB": "WAKE",
-   "lines": {
-    "SBD": {
-     "value": 14.5,
-     "open": 12.5
-    },
-    "CBS": {
-     "value": 14.5,
-     "open": 10.5
-    }
-   },
    "conferences": [
     "ACC",
     "ACC"
    ],
    "ranked": true,
    "kickoffTs": 1795897800000,
-   "publicPctA": 27.9
+   "score": {
+    "a": 7,
+    "b": 31
+   },
+   "openAvg": 11.5,
+   "closeAvg": 14.5,
+   "publicPctA": 27.9,
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "sharpSide": "WAKE",
+   "result": "win"
   },
   "CFB|OKLA @ MIZZ": {
    "sport": "CFB",
@@ -28640,204 +28644,222 @@
    "result": "loss"
   },
   "CFB|KSTATE @ IOWAST": {
+   "final": true,
    "sport": "CFB",
    "matchup": "KSTATE @ IOWAST",
    "sideA": "KSTATE",
    "sideB": "IOWAST",
-   "lines": {
-    "CBS": {
-     "value": 6,
-     "open": 5.5
-    },
-    "SBD": {
-     "value": 9,
-     "open": 5
-    }
-   },
    "conferences": [
     "Big 12",
     "Big 12"
    ],
    "kickoffTs": 1795892400000,
-   "publicPctA": 26.9
+   "score": {
+    "a": 20,
+    "b": 38
+   },
+   "openAvg": 5.25,
+   "closeAvg": 7.5,
+   "publicPctA": 26.9,
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "sharpSide": "IOWAST",
+   "result": "win"
   },
   "CFB|UCF @ COLO": {
+   "final": true,
    "sport": "CFB",
    "matchup": "UCF @ COLO",
    "sideA": "UCF",
    "sideB": "COLO",
-   "lines": {
-    "CBS": {
-     "value": 3.5,
-     "open": 1.5
-    },
-    "SBD": {
-     "value": 6,
-     "open": 2
-    }
-   },
    "conferences": [
     "Big 12",
     "Big 12"
    ],
    "kickoffTs": 1795892400000,
-   "publicPctA": 62.2
+   "score": {
+    "a": 28,
+    "b": 47
+   },
+   "openAvg": 1.75,
+   "closeAvg": 4.75,
+   "publicPctA": 62.2,
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "sharpSide": "COLO",
+   "result": "win"
   },
   "CFB|SC @ CLEM": {
+   "final": true,
    "sport": "CFB",
    "matchup": "SC @ CLEM",
    "sideA": "SC",
    "sideB": "CLEM",
-   "lines": {
-    "CBS": {
-     "value": -7,
-     "open": 3
-    },
-    "SBD": {
-     "value": -6.5,
-     "open": -3
-    }
-   },
    "conferences": [
     "SEC",
     "ACC"
    ],
    "kickoffTs": 1795896000000,
-   "publicPctA": 48.7
+   "score": {
+    "a": 17,
+    "b": 21
+   },
+   "openAvg": 0,
+   "closeAvg": -6.75,
+   "publicPctA": 48.7,
+   "movementSide": "A",
+   "publicMajority": "B",
+   "isRlm": true,
+   "sharpSide": "SC",
+   "result": "loss"
   },
   "CFB|UVA @ VATECH": {
+   "final": true,
    "sport": "CFB",
    "matchup": "UVA @ VATECH",
    "sideA": "UVA",
    "sideB": "VATECH",
-   "lines": {
-    "CBS": {
-     "value": 2.5,
-     "open": 1.5
-    },
-    "SBD": {
-     "value": 2,
-     "open": 3
-    }
-   },
    "conferences": [
     "ACC",
     "ACC"
    ],
    "kickoffTs": 1795896000000,
-   "publicPctA": 34.9
+   "score": {
+    "a": 37,
+    "b": 13
+   },
+   "openAvg": 2.25,
+   "closeAvg": 2.25,
+   "publicPctA": 34.9,
+   "movementSide": null,
+   "publicMajority": "B",
+   "isRlm": false,
+   "sharpSide": null,
+   "result": null
   },
   "CFB|CINCY @ BYU": {
+   "final": true,
    "sport": "CFB",
    "matchup": "CINCY @ BYU",
    "sideA": "CINCY",
    "sideB": "BYU",
-   "lines": {
-    "CBS": {
-     "value": 18,
-     "open": 13.5
-    },
-    "SBD": {
-     "value": 17.5,
-     "open": 13.5
-    }
-   },
    "conferences": [
     "Big 12",
     "Big 12"
    ],
    "ranked": true,
    "kickoffTs": 1795897800000,
-   "publicPctA": 53.3
+   "score": {
+    "a": 10,
+    "b": 42
+   },
+   "openAvg": 13.5,
+   "closeAvg": 17.75,
+   "publicPctA": 53.3,
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "sharpSide": "BYU",
+   "result": "win"
   },
   "CFB|SMU @ STNFRD": {
+   "final": true,
    "sport": "CFB",
    "matchup": "SMU @ STNFRD",
    "sideA": "SMU",
    "sideB": "STNFRD",
-   "lines": {
-    "CBS": {
-     "value": -7,
-     "open": -11.5
-    },
-    "SBD": {
-     "value": -7.5,
-     "open": -10
-    }
-   },
    "conferences": [
     "ACC",
     "ACC"
    ],
    "kickoffTs": 1795897800000,
-   "publicPctA": 63.1
+   "score": {
+    "a": 34,
+    "b": 35
+   },
+   "openAvg": -10.75,
+   "closeAvg": -7.25,
+   "publicPctA": 63.1,
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "sharpSide": "STNFRD",
+   "result": "win"
   },
   "CFB|PSU @ MD": {
+   "final": true,
    "sport": "CFB",
    "matchup": "PSU @ MD",
    "sideA": "PSU",
    "sideB": "MD",
-   "lines": {
-    "CBS": {
-     "value": -8.5,
-     "open": -8.5
-    },
-    "SBD": {
-     "value": -9,
-     "open": -7.5
-    }
-   },
    "conferences": [
     "Big Ten",
     "Big Ten"
    ],
    "kickoffTs": 1795897800000,
-   "publicPctA": 62.8
+   "score": {
+    "a": 27,
+    "b": 26
+   },
+   "openAvg": -7.5,
+   "closeAvg": -8.75,
+   "publicPctA": 62.8,
+   "movementSide": "A",
+   "publicMajority": "A",
+   "isRlm": false,
+   "sharpSide": "PSU",
+   "result": "loss"
   },
   "CFB|MICHST @ RUT": {
+   "final": true,
    "sport": "CFB",
    "matchup": "MICHST @ RUT",
    "sideA": "MICHST",
    "sideB": "RUT",
-   "lines": {
-    "CBS": {
-     "value": -2.5,
-     "open": -1.5
-    },
-    "SBD": {
-     "value": -2.5,
-     "open": -2.5
-    }
-   },
    "conferences": [
     "Big Ten",
     "Big Ten"
    ],
    "kickoffTs": 1795900500000,
-   "publicPctA": 62.3
+   "score": {
+    "a": 25,
+    "b": 21
+   },
+   "openAvg": -1.5,
+   "closeAvg": -2.5,
+   "publicPctA": 62.3,
+   "movementSide": "A",
+   "publicMajority": "A",
+   "isRlm": false,
+   "sharpSide": "MICHST",
+   "result": "win"
   },
   "CFB|OKLA @ MIZZOU": {
+   "final": true,
    "sport": "CFB",
    "matchup": "OKLA @ MIZZOU",
    "sideA": "OKLA",
    "sideB": "MIZZOU",
-   "lines": {
-    "CBS": {
-     "value": -1,
-     "open": 1.5
-    },
-    "SBD": {
-     "value": 1.5,
-     "open": 1.5
-    }
-   },
    "conferences": [
     "SEC",
     "SEC"
    ],
+   "ranked": true,
    "kickoffTs": 1795900500000,
+   "score": {
+    "a": 34,
+    "b": 31
+   },
+   "openAvg": 1.5,
+   "closeAvg": 0.25,
    "publicPctA": 53.4,
-   "ranked": true
+   "movementSide": "A",
+   "publicMajority": "A",
+   "isRlm": false,
+   "sharpSide": "OKLA",
+   "result": "win"
   },
   "CFB|KANSAS @ OKLAST": {
    "sport": "CFB",
@@ -28846,7 +28868,7 @@
    "sideB": "OKLAST",
    "lines": {
     "CBS": {
-     "value": 6,
+     "value": 6.5,
      "open": 6.5
     },
     "SBD": {
@@ -28859,7 +28881,7 @@
     "Big 12"
    ],
    "kickoffTs": 1795907700000,
-   "publicPctA": 29.8
+   "publicPctA": 30.9
   },
   "CFB|PURDUE @ IND": {
    "sport": "CFB",
@@ -28882,7 +28904,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1795910400000,
-   "publicPctA": 27.3
+   "publicPctA": 25.3
   },
   "CFB|TENN @ VANDY": {
    "sport": "CFB",
@@ -28891,11 +28913,11 @@
    "sideB": "VANDY",
    "lines": {
     "CBS": {
-     "value": -13.5,
+     "value": -14,
      "open": -3
     },
     "SBD": {
-     "value": -13.5,
+     "value": -14,
      "open": -10.5
     }
    },
@@ -28905,7 +28927,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1795910400000,
-   "publicPctA": 77.8
+   "publicPctA": 77
   },
   "CFB|AUBURN @ BAMA": {
    "sport": "CFB",
@@ -28914,11 +28936,11 @@
    "sideB": "BAMA",
    "lines": {
     "CBS": {
-     "value": 14.5,
+     "value": 13.5,
      "open": 10
     },
     "SBD": {
-     "value": 14.5,
+     "value": 13.5,
      "open": 14.5
     }
    },
@@ -28928,7 +28950,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1795912200000,
-   "publicPctA": 57
+   "publicPctA": 50.1
   },
   "CFB|PITT @ CAL": {
    "sport": "CFB",
@@ -28941,7 +28963,7 @@
      "open": -8.5
     },
     "SBD": {
-     "value": -9,
+     "value": -10.5,
      "open": -5.5
     }
    },
@@ -28950,7 +28972,7 @@
     "ACC"
    ],
    "kickoffTs": 1795912200000,
-   "publicPctA": 56.1
+   "publicPctA": 64.9
   },
   "CFB|WASH @ OREG": {
    "sport": "CFB",
@@ -28959,7 +28981,7 @@
    "sideB": "OREG",
    "lines": {
     "CBS": {
-     "value": 14,
+     "value": 13.5,
      "open": 15.5
     },
     "SBD": {
@@ -28973,7 +28995,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1795912200000,
-   "publicPctA": 42.7
+   "publicPctA": 40.3
   },
   "CFB|ARIZST @ ARIZ": {
    "sport": "CFB",
@@ -28996,7 +29018,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1795917600000,
-   "publicPctA": 37.2
+   "publicPctA": 31.9
   },
   "CFB|BAYLOR @ HOU": {
    "sport": "CFB",
@@ -29019,7 +29041,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1795919400000,
-   "publicPctA": 25.5
+   "publicPctA": 25.9
   },
   "CFB|TOLEDO @ OHIO": {
    "final": true,
@@ -29231,23 +29253,25 @@
    "result": "loss"
   },
   "CFB|FAU @ ECU": {
+   "final": true,
    "sport": "CFB",
    "matchup": "FAU @ ECU",
    "sideA": "FAU",
    "sideB": "ECU",
-   "lines": {
-    "CBS": {
-     "value": 3,
-     "open": 2.5
-    },
-    "SBD": {
-     "value": 3.5,
-     "open": 2.5
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795888800000,
-   "publicPctA": 51.2
+   "score": {
+    "a": 42,
+    "b": 16
+   },
+   "openAvg": 2.5,
+   "closeAvg": 3.25,
+   "publicPctA": 51.2,
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "sharpSide": "ECU",
+   "result": "loss"
   },
   "CFB|USM @ ODU": {
    "final": true,
@@ -29292,250 +29316,280 @@
    "result": "win"
   },
   "CFB|KENSAW @ WKY": {
+   "final": true,
    "sport": "CFB",
    "matchup": "KENSAW @ WKY",
    "sideA": "KENSAW",
    "sideB": "WKY",
-   "lines": {
-    "CBS": {
-     "value": -3.5,
-     "open": -1.5
-    },
-    "SBD": {
-     "value": 0.5,
-     "open": -2
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795888800000,
-   "publicPctA": 51.4
+   "score": {
+    "a": 35,
+    "b": 31
+   },
+   "openAvg": -1.75,
+   "closeAvg": -1.5,
+   "publicPctA": 51.4,
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "sharpSide": "WKY",
+   "result": "loss"
   },
   "CFB|NMEXST @ MTSU": {
+   "final": true,
    "sport": "CFB",
    "matchup": "NMEXST @ MTSU",
    "sideA": "NMEXST",
    "sideB": "MTSU",
-   "lines": {
-    "CBS": {
-     "value": 3.5,
-     "open": 3.5
-    }
-   },
    "conferences": [],
-   "kickoffTs": 1795892400000
+   "kickoffTs": 1795892400000,
+   "score": {
+    "a": 35,
+    "b": 49
+   },
+   "openAvg": 3.5,
+   "closeAvg": 3.5,
+   "movementSide": null,
+   "publicMajority": null,
+   "isRlm": false,
+   "sharpSide": null,
+   "result": null
   },
   "CFB|SAMST @ FIU": {
+   "final": true,
    "sport": "CFB",
    "matchup": "SAMST @ FIU",
    "sideA": "SAMST",
    "sideB": "FIU",
-   "lines": {
-    "CBS": {
-     "value": 12.5,
-     "open": 10.5
-    },
-    "SBD": {
-     "value": 12,
-     "open": 11
-    }
-   },
    "conferences": [],
-   "publicPctA": 34.1
+   "score": {
+    "a": 16,
+    "b": 28
+   },
+   "openAvg": 10.75,
+   "closeAvg": 12.25,
+   "publicPctA": 34.1,
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "sharpSide": "FIU",
+   "result": "loss"
   },
   "CFB|LIB @ MOST": {
+   "final": true,
    "sport": "CFB",
    "matchup": "LIB @ MOST",
    "sideA": "LIB",
    "sideB": "MOST",
-   "lines": {
-    "CBS": {
-     "value": -18.5,
-     "open": -14.5
-    },
-    "SBD": {
-     "value": -19,
-     "open": -15
-    }
-   },
    "conferences": [],
    "ranked": true,
    "kickoffTs": 1795892400000,
-   "publicPctA": 75.6
+   "score": {
+    "a": 52,
+    "b": 29
+   },
+   "openAvg": -14.75,
+   "closeAvg": -18.75,
+   "publicPctA": 75.6,
+   "movementSide": "A",
+   "publicMajority": "A",
+   "isRlm": false,
+   "sharpSide": "LIB",
+   "result": "win"
   },
   "CFB|ARMY @ RICE": {
+   "final": true,
    "sport": "CFB",
    "matchup": "ARMY @ RICE",
    "sideA": "ARMY",
    "sideB": "RICE",
-   "lines": {
-    "CBS": {
-     "value": -4.5,
-     "open": -7.5
-    },
-    "SBD": {
-     "value": -8,
-     "open": -7
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795892400000,
-   "publicPctA": 76.9
+   "score": {
+    "a": 35,
+    "b": 17
+   },
+   "openAvg": -7.25,
+   "closeAvg": -6.25,
+   "publicPctA": 76.9,
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "sharpSide": "RICE",
+   "result": "loss"
   },
   "CFB|CSTCAR @ JMAD": {
+   "final": true,
    "sport": "CFB",
    "matchup": "CSTCAR @ JMAD",
    "sideA": "CSTCAR",
    "sideB": "JMAD",
-   "lines": {
-    "CBS": {
-     "value": 17.5,
-     "open": 13.5
-    },
-    "SBD": {
-     "value": 22,
-     "open": 15
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795892400000,
-   "publicPctA": 35.4
+   "score": {
+    "a": 10,
+    "b": 66
+   },
+   "openAvg": 14.25,
+   "closeAvg": 19.75,
+   "publicPctA": 35.4,
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "sharpSide": "JMAD",
+   "result": "win"
   },
   "CFB|UL @ GAST": {
+   "final": true,
    "sport": "CFB",
    "matchup": "UL @ GAST",
    "sideA": "UL",
    "sideB": "GAST",
-   "lines": {
-    "CBS": {
-     "value": -4.5,
-     "open": -3
-    },
-    "SBD": {
-     "value": -3.5,
-     "open": -5.5
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795892400000,
-   "publicPctA": 63.9
+   "score": {
+    "a": 40,
+    "b": 38
+   },
+   "openAvg": -4.25,
+   "closeAvg": -4,
+   "publicPctA": 63.9,
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "sharpSide": "GAST",
+   "result": "win"
   },
   "CFB|TROY @ ARKST": {
+   "final": true,
    "sport": "CFB",
    "matchup": "TROY @ ARKST",
    "sideA": "TROY",
    "sideB": "ARKST",
-   "lines": {
-    "CBS": {
-     "value": 3.5,
-     "open": 3.5
-    },
-    "SBD": {
-     "value": 3.5,
-     "open": 3.5
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795896000000,
-   "publicPctA": 41.7
+   "score": {
+    "a": 7,
+    "b": 21
+   },
+   "openAvg": 3.5,
+   "closeAvg": 3.5,
+   "publicPctA": 41.7,
+   "movementSide": null,
+   "publicMajority": "B",
+   "isRlm": false,
+   "sharpSide": null,
+   "result": null
   },
   "CFB|UTEP @ NILL": {
+   "final": true,
    "sport": "CFB",
    "matchup": "UTEP @ NILL",
    "sideA": "UTEP",
    "sideB": "NILL",
-   "lines": {
-    "CBS": {
-     "value": 5.5,
-     "open": 4.5
-    },
-    "SBD": {
-     "value": 5.5,
-     "open": 4
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795897800000,
-   "publicPctA": 37.3
+   "score": {
+    "a": 24,
+    "b": 31
+   },
+   "openAvg": 4.25,
+   "closeAvg": 5.5,
+   "publicPctA": 37.3,
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "sharpSide": "NILL",
+   "result": "win"
   },
   "CFB|UMASS @ BGREEN": {
+   "final": true,
    "sport": "CFB",
    "matchup": "UMASS @ BGREEN",
    "sideA": "UMASS",
    "sideB": "BGREEN",
-   "lines": {
-    "CBS": {
-     "value": 4,
-     "open": 1.5
-    },
-    "SBD": {
-     "value": 3.5,
-     "open": 1.5
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795897800000,
-   "publicPctA": 60.9
+   "score": {
+    "a": 16,
+    "b": 13
+   },
+   "openAvg": 1.5,
+   "closeAvg": 3.75,
+   "publicPctA": 60.9,
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "sharpSide": "BGREEN",
+   "result": "loss"
   },
   "CFB|GATECH @ UGA": {
+   "final": true,
    "sport": "CFB",
    "matchup": "GATECH @ UGA",
    "sideA": "GATECH",
    "sideB": "UGA",
-   "lines": {
-    "CBS": {
-     "value": 37.5,
-     "open": 35.5
-    },
-    "SBD": {
-     "value": 37,
-     "open": 36
-    }
-   },
    "conferences": [
     "ACC",
     "SEC"
    ],
    "ranked": true,
    "kickoffTs": 1795897800000,
-   "publicPctA": 37.2
+   "score": {
+    "a": 0,
+    "b": 63
+   },
+   "openAvg": 35.75,
+   "closeAvg": 37.25,
+   "publicPctA": 37.2,
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "sharpSide": "UGA",
+   "result": "win"
   },
   "CFB|JAXST @ DE": {
+   "final": true,
    "sport": "CFB",
    "matchup": "JAXST @ DE",
    "sideA": "JAXST",
    "sideB": "DE",
-   "lines": {
-    "CBS": {
-     "value": 3.5,
-     "open": 1.5
-    },
-    "SBD": {
-     "value": 3,
-     "open": 2
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795897800000,
-   "publicPctA": 62.5
+   "score": {
+    "a": 28,
+    "b": 14
+   },
+   "openAvg": 1.75,
+   "closeAvg": 3.25,
+   "publicPctA": 62.5,
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "sharpSide": "DE",
+   "result": "loss"
   },
   "CFB|UAB @ NTEXAS": {
+   "final": true,
    "sport": "CFB",
    "matchup": "UAB @ NTEXAS",
    "sideA": "UAB",
    "sideB": "NTEXAS",
-   "lines": {
-    "CBS": {
-     "value": 3,
-     "open": 4.5
-    },
-    "SBD": {
-     "value": 2.5,
-     "open": 4.5
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795899600000,
-   "publicPctA": 20.5
+   "score": {
+    "a": 8,
+    "b": 23
+   },
+   "openAvg": 4.5,
+   "closeAvg": 2.75,
+   "publicPctA": 20.5,
+   "movementSide": "A",
+   "publicMajority": "B",
+   "isRlm": true,
+   "sharpSide": "UAB",
+   "result": "loss"
   },
   "CFB|NEVADA @ UNLV": {
    "sport": "CFB",
@@ -29544,17 +29598,17 @@
    "sideB": "UNLV",
    "lines": {
     "CBS": {
-     "value": 4.5,
+     "value": 3.5,
      "open": 4.5
     },
     "SBD": {
-     "value": 4.5,
+     "value": 4,
      "open": 4.5
     }
    },
    "conferences": [],
    "kickoffTs": 1795917600000,
-   "publicPctA": 22.4
+   "publicPctA": 24.6
   },
   "CFB|NDSU @ SJSU": {
    "sport": "CFB",
@@ -29733,7 +29787,7 @@
      "open": -2
     },
     "CBS": {
-     "value": -5.5,
+     "value": -5,
      "open": -6.5
     }
    },
@@ -29841,7 +29895,7 @@
      "open": 2
     },
     "CBS": {
-     "value": -1,
+     "value": -1.5,
      "open": 2.5
     }
    },
@@ -29859,7 +29913,7 @@
      "open": 3.5
     },
     "CBS": {
-     "value": 4.5,
+     "value": 6,
      "open": 4.5
     }
    },
@@ -29867,23 +29921,25 @@
    "publicPctA": 69.8
   },
   "CFB|TULANE @ SFLA": {
+   "final": true,
    "sport": "CFB",
    "matchup": "TULANE @ SFLA",
    "sideA": "TULANE",
    "sideB": "SFLA",
-   "lines": {
-    "CBS": {
-     "value": 7,
-     "open": 8.5
-    },
-    "SBD": {
-     "value": 7,
-     "open": 7.5
-    }
-   },
    "conferences": [],
    "kickoffTs": 1795897800000,
-   "publicPctA": 62
+   "score": {
+    "a": 24,
+    "b": 34
+   },
+   "openAvg": 8,
+   "closeAvg": 7,
+   "publicPctA": 62,
+   "movementSide": "A",
+   "publicMajority": "A",
+   "isRlm": false,
+   "sharpSide": "TULANE",
+   "result": "loss"
   },
   "CFB|SDGST @ WASHST": {
    "sport": "CFB",
@@ -29896,13 +29952,13 @@
      "open": -4.5
     },
     "SBD": {
-     "value": 3.5,
+     "value": 3,
      "open": -3.5
     }
    },
    "conferences": [],
    "kickoffTs": 1795908600000,
-   "publicPctA": 57.1
+   "publicPctA": 50.4
   },
   "CFB|TXSTSM @ UTAHST": {
    "sport": "CFB",
@@ -29915,13 +29971,13 @@
      "open": -7.5
     },
     "SBD": {
-     "value": -7.5,
+     "value": -7,
      "open": -7.5
     }
    },
    "conferences": [],
    "kickoffTs": 1795919400000,
-   "publicPctA": 60.5
+   "publicPctA": 63.7
   },
   "CFB|SACST @ HAWAII": {
    "sport": "CFB",
@@ -29940,7 +29996,7 @@
    },
    "conferences": [],
    "kickoffTs": 1795924800000,
-   "publicPctA": 46.9
+   "publicPctA": 37.4
   },
   "CFB|GRAM @ SOU": {
    "sport": "CFB",
@@ -30093,6 +30149,110 @@
    },
    "conferences": [],
    "kickoffTs": 1795914000000,
+   "publicPctA": 0
+  },
+  "CFB|JVST @ LIB": {
+   "sport": "CFB",
+   "matchup": "JVST @ LIB",
+   "sideA": "JVST",
+   "sideB": "LIB",
+   "lines": {
+    "SBD": {
+     "value": 13,
+     "open": 12.5
+    }
+   },
+   "conferences": [],
+   "ranked": true,
+   "kickoffTs": 1796425200000,
+   "publicPctA": 0
+  },
+  "CFB|SDSU @ BSU": {
+   "sport": "CFB",
+   "matchup": "SDSU @ BSU",
+   "sideA": "SDSU",
+   "sideB": "BSU",
+   "lines": {
+    "SBD": {
+     "value": 15.5,
+     "open": 15.5
+    }
+   },
+   "conferences": [],
+   "ranked": true,
+   "kickoffTs": 1796432400000,
+   "publicPctA": 0
+  },
+  "CFB|TTU @ UTAH": {
+   "sport": "CFB",
+   "matchup": "TTU @ UTAH",
+   "sideA": "TTU",
+   "sideB": "UTAH",
+   "lines": {
+    "SBD": {
+     "value": 2.5,
+     "open": 2.5
+    }
+   },
+   "conferences": [
+    "Big 12",
+    "Big 12"
+   ],
+   "ranked": true,
+   "kickoffTs": 1796432400000,
+   "publicPctA": 0
+  },
+  "CFB|WAKE @ MIA": {
+   "sport": "CFB",
+   "matchup": "WAKE @ MIA",
+   "sideA": "WAKE",
+   "sideB": "MIA",
+   "lines": {
+    "SBD": {
+     "value": 3,
+     "open": 3
+    }
+   },
+   "conferences": [
+    "ACC",
+    "ACC"
+   ],
+   "ranked": true,
+   "kickoffTs": 1796490000000,
+   "publicPctA": 0
+  },
+  "CFB|TOL @ BUFF": {
+   "sport": "CFB",
+   "matchup": "TOL @ BUFF",
+   "sideA": "TOL",
+   "sideB": "BUFF",
+   "lines": {
+    "SBD": {
+     "value": -7,
+     "open": -7
+    }
+   },
+   "conferences": [],
+   "kickoffTs": 1796490000000,
+   "publicPctA": 0
+  },
+  "CFB|TEX @ UGA": {
+   "sport": "CFB",
+   "matchup": "TEX @ UGA",
+   "sideA": "TEX",
+   "sideB": "UGA",
+   "lines": {
+    "SBD": {
+     "value": 9,
+     "open": 7.5
+    }
+   },
+   "conferences": [
+    "SEC",
+    "SEC"
+   ],
+   "ranked": true,
+   "kickoffTs": 1796504400000,
    "publicPctA": 0
   }
  }
