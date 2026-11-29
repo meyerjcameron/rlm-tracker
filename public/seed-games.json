@@ -13,26 +13,7 @@
       }
     ],
     "kickoff": "Sun, Nov 29, 2026 · 12:00 PM CT",
-    "kickoffTs": 1795975200000,
-    "injuriesA": [
-      {
-        "name": "N. Madubuike",
-        "position": "DT",
-        "status": "Out"
-      },
-      {
-        "name": "J. Hawkins",
-        "position": "SAF",
-        "status": "Out"
-      }
-    ],
-    "injuriesB": [
-      {
-        "name": "D. Hunter",
-        "position": "DE",
-        "status": "Out"
-      }
-    ]
+    "kickoffTs": 1795975200000
   },
   {
     "matchup": "NO @ CIN",
@@ -48,14 +29,7 @@
       }
     ],
     "kickoff": "Sun, Nov 29, 2026 · 12:00 PM CT",
-    "kickoffTs": 1795975200000,
-    "injuriesA": [
-      {
-        "name": "J. Johnson",
-        "position": "TE",
-        "status": "Out"
-      }
-    ]
+    "kickoffTs": 1795975200000
   },
   {
     "matchup": "NYG @ IND",
@@ -65,27 +39,13 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -4.5,
+        "value": -3.5,
         "open": -6.5,
         "openTimestamp": 1795385849000
       }
     ],
     "kickoff": "Sun, Nov 29, 2026 · 12:00 PM CT",
-    "kickoffTs": 1795975200000,
-    "injuriesA": [
-      {
-        "name": "S. Harris",
-        "position": "DE",
-        "status": "Out"
-      }
-    ],
-    "injuriesB": [
-      {
-        "name": "C. Ward",
-        "position": "CB",
-        "status": "Out"
-      }
-    ]
+    "kickoffTs": 1795975200000
   },
   {
     "matchup": "NYJ @ MIA",
@@ -95,20 +55,13 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -5.5,
+        "value": -6.5,
         "open": -3,
         "openTimestamp": 1795385849000
       }
     ],
     "kickoff": "Sun, Nov 29, 2026 · 12:00 PM CT",
-    "kickoffTs": 1795975200000,
-    "injuriesB": [
-      {
-        "name": "J. Brents",
-        "position": "CB",
-        "status": "Out"
-      }
-    ]
+    "kickoffTs": 1795975200000
   },
   {
     "matchup": "ATL @ MIN",
@@ -118,27 +71,13 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 7,
+        "value": 6.5,
         "open": 7,
         "openTimestamp": 1795385849000
       }
     ],
     "kickoff": "Sun, Nov 29, 2026 · 12:00 PM CT",
-    "kickoffTs": 1795975200000,
-    "injuriesA": [
-      {
-        "name": "D. Hellams",
-        "position": "SAF",
-        "status": "Out"
-      }
-    ],
-    "injuriesB": [
-      {
-        "name": "I. Rodgers",
-        "position": "CB",
-        "status": "Out"
-      }
-    ]
+    "kickoffTs": 1795975200000
   },
   {
     "matchup": "TEN @ JAC",
@@ -148,7 +87,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 14.5,
+        "value": 13.5,
         "open": 14.5,
         "openTimestamp": 1795385849000
       }
@@ -157,26 +96,9 @@
     "kickoffTs": 1795975200000,
     "injuriesA": [
       {
-        "name": "C. Flott",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
         "name": "J. Williams",
         "position": "LB",
         "status": "IR"
-      }
-    ],
-    "injuriesB": [
-      {
-        "name": "B. Tuten",
-        "position": "RB",
-        "status": "Out"
-      },
-      {
-        "name": "P. Washington",
-        "position": "WR",
-        "status": "Out"
       }
     ]
   },
@@ -204,13 +126,13 @@
     ],
     "injuriesB": [
       {
-        "name": "J. Herbert",
-        "position": "QB",
+        "name": "D. Henley",
+        "position": "LB",
         "status": "Out"
       },
       {
-        "name": "D. Henley",
-        "position": "LB",
+        "name": "J. Herbert",
+        "position": "QB",
         "status": "Out"
       }
     ]
@@ -272,6 +194,16 @@
         "status": "Out"
       },
       {
+        "name": "Q. Nelson",
+        "position": "G",
+        "status": "Out"
+      },
+      {
+        "name": "A. Lucas",
+        "position": "OT",
+        "status": "Out"
+      },
+      {
         "name": "S. Darnold",
         "position": "QB",
         "status": "Out"
@@ -293,7 +225,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 6,
+        "value": 6.5,
         "open": 4.5,
         "openTimestamp": 1795385849000
       }
@@ -302,12 +234,12 @@
     "kickoffTs": 1796001600000,
     "injuriesA": [
       {
-        "name": "T. Hemingway",
+        "name": "A. Butler",
         "position": "DT",
         "status": "Out"
       },
       {
-        "name": "A. Butler",
+        "name": "T. Hemingway",
         "position": "DT",
         "status": "Out"
       }
@@ -472,7 +404,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 3,
+        "value": 3.5,
         "open": 3,
         "openTimestamp": 1795366291000
       },
@@ -523,12 +455,14 @@
       {
         "book": "CBS",
         "value": 3,
-        "open": 2.5
+        "open": 2.5,
+        "openTimestamp": 1795948387000
       },
       {
         "book": "SBD",
         "value": 2.5,
-        "open": 2.5
+        "open": 2.5,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Fri, Dec 4, 2026 · 7:00 PM CT",
@@ -543,6 +477,21 @@
     "ranked": true
   },
   {
+    "matchup": "NDST @ NMEX",
+    "sport": "CFB",
+    "sideA": "NDST",
+    "sideB": "NMEX",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 7,
+        "open": 6.5,
+        "openTimestamp": 1792298440000
+      }
+    ],
+    "conferences": []
+  },
+  {
     "matchup": "WAKE @ MIAMI",
     "sport": "CFB",
     "sideA": "WAKE",
@@ -551,17 +500,19 @@
       {
         "book": "CBS",
         "value": 3.5,
-        "open": 2.5
+        "open": 2.5,
+        "openTimestamp": 1795948387000
       },
       {
         "book": "SBD",
         "value": 3,
-        "open": 3
+        "open": 3,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 11:00 AM CT",
     "kickoffTs": 1796490000000,
-    "public": 0,
+    "public": 20.4,
     "conferences": [
       "ACC",
       "ACC"
@@ -579,12 +530,14 @@
       {
         "book": "CBS",
         "value": -7,
-        "open": -7
+        "open": -7,
+        "openTimestamp": 1795948387000
       },
       {
         "book": "SBD",
         "value": -7.5,
-        "open": -7
+        "open": -7,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 11:00 AM CT",
@@ -625,12 +578,14 @@
       {
         "book": "CBS",
         "value": -13.5,
-        "open": -13.5
+        "open": -13.5,
+        "openTimestamp": 1795948387000
       },
       {
         "book": "SBD",
         "value": -13.5,
-        "open": -13.5
+        "open": -13.5,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 7:00 PM CT",
@@ -643,6 +598,24 @@
     "rankA": 12,
     "rankB": 10,
     "ranked": true
+  },
+  {
+    "matchup": "NDSU @ UNM",
+    "sport": "CFB",
+    "sideA": "NDSU",
+    "sideB": "UNM",
+    "lines": [
+      {
+        "book": "SBD",
+        "value": 7,
+        "open": 6.5,
+        "openTimestamp": 1792281903000
+      }
+    ],
+    "kickoff": "Fri, Dec 4, 2026 · 8:00 PM CT",
+    "kickoffTs": 1796436000000,
+    "public": 0,
+    "conferences": []
   },
   {
     "matchup": "AAMU @ PV",
@@ -670,8 +643,9 @@
     "lines": [
       {
         "book": "SBD",
-        "value": -12,
-        "open": -12.5
+        "value": -9.5,
+        "open": -12.5,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 11:00 AM CT",
@@ -688,7 +662,8 @@
       {
         "book": "SBD",
         "value": 10.5,
-        "open": 11
+        "open": 11,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 11:00 AM CT",
@@ -704,8 +679,9 @@
     "lines": [
       {
         "book": "SBD",
-        "value": 13,
-        "open": 12.5
+        "value": 15.5,
+        "open": 12.5,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 1:00 PM CT",
@@ -722,7 +698,8 @@
       {
         "book": "SBD",
         "value": 1.5,
-        "open": 1.5
+        "open": 1.5,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 1:00 PM CT",
@@ -739,7 +716,8 @@
       {
         "book": "SBD",
         "value": 16.5,
-        "open": 16.5
+        "open": 16.5,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 2:00 PM CT",
@@ -755,8 +733,9 @@
     "lines": [
       {
         "book": "SBD",
-        "value": 16.5,
-        "open": 16.5
+        "value": 18.5,
+        "open": 16.5,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 2:00 PM CT",
@@ -772,8 +751,9 @@
     "lines": [
       {
         "book": "SBD",
-        "value": 5,
-        "open": 4.5
+        "value": 6.5,
+        "open": 4.5,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 3:00 PM CT",
@@ -789,8 +769,9 @@
     "lines": [
       {
         "book": "SBD",
-        "value": 9.5,
-        "open": 9.5
+        "value": 9,
+        "open": 9.5,
+        "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 9:00 PM CT",
@@ -6059,13 +6040,6 @@
     "matchup": "USC @ WIS",
     "kickoff": "Sat, Oct 24, 2026 · 6:30 PM CT",
     "kickoffTs": 1792884600000,
-    "lines": [],
-    "kickoffOnly": true
-  },
-  {
-    "matchup": "NDSU @ UNM",
-    "kickoff": "Sat, Oct 24, 2026 · 9:00 PM CT",
-    "kickoffTs": 1792893600000,
     "lines": [],
     "kickoffOnly": true
   },
