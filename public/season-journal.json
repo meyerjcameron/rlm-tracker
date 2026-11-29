@@ -21526,12 +21526,12 @@
    "sideB": "PV",
    "lines": {
     "SBD": {
-     "value": -1.5,
-     "open": -3
+     "value": 1.5,
+     "open": 1.5
     }
    },
    "conferences": [],
-   "kickoffTs": 1794081600000,
+   "kickoffTs": 1796497200000,
    "publicPctA": 0
   },
   "CFB|SFA @ LAM": {
@@ -26768,18 +26768,18 @@
    "sideB": "BOISE",
    "lines": {
     "CBS": {
-     "value": 20.5,
-     "open": 18.5
+     "value": 16.5,
+     "open": 14.5
     },
     "SBD": {
-     "value": 20.5,
-     "open": 17.5
+     "value": 16.5,
+     "open": 15.5
     }
    },
    "conferences": [],
    "ranked": true,
-   "kickoffTs": 1795314600000,
-   "publicPctA": 46
+   "kickoffTs": 1796432400000,
+   "publicPctA": 0
   },
   "CFB|OKLAST @ ARIZST": {
    "sport": "CFB",
@@ -29787,7 +29787,7 @@
      "open": -2
     },
     "CBS": {
-     "value": -5,
+     "value": -4.5,
      "open": -6.5
     }
    },
@@ -29895,7 +29895,7 @@
      "open": 2
     },
     "CBS": {
-     "value": -1.5,
+     "value": -1,
      "open": 2.5
     }
    },
@@ -30253,6 +30253,214 @@
    ],
    "ranked": true,
    "kickoffTs": 1796504400000,
+   "publicPctA": 0
+  },
+  "CFB|TXTECH @ UTAH": {
+   "sport": "CFB",
+   "matchup": "TXTECH @ UTAH",
+   "sideA": "TXTECH",
+   "sideB": "UTAH",
+   "lines": {
+    "CBS": {
+     "value": 3,
+     "open": 2.5
+    },
+    "SBD": {
+     "value": 2.5,
+     "open": 2.5
+    }
+   },
+   "conferences": [
+    "Big 12",
+    "Big 12"
+   ],
+   "ranked": true,
+   "kickoffTs": 1796432400000,
+   "publicPctA": 0
+  },
+  "CFB|WAKE @ MIAMI": {
+   "sport": "CFB",
+   "matchup": "WAKE @ MIAMI",
+   "sideA": "WAKE",
+   "sideB": "MIAMI",
+   "lines": {
+    "CBS": {
+     "value": 3.5,
+     "open": 2.5
+    },
+    "SBD": {
+     "value": 3,
+     "open": 3
+    }
+   },
+   "conferences": [
+    "ACC",
+    "ACC"
+   ],
+   "ranked": true,
+   "kickoffTs": 1796490000000,
+   "publicPctA": 0
+  },
+  "CFB|TOLEDO @ BUFF": {
+   "sport": "CFB",
+   "matchup": "TOLEDO @ BUFF",
+   "sideA": "TOLEDO",
+   "sideB": "BUFF",
+   "lines": {
+    "CBS": {
+     "value": -7,
+     "open": -7
+    },
+    "SBD": {
+     "value": -7.5,
+     "open": -7
+    }
+   },
+   "conferences": [],
+   "kickoffTs": 1796490000000,
+   "publicPctA": 0
+  },
+  "CFB|IND @ UCLA": {
+   "sport": "CFB",
+   "matchup": "IND @ UCLA",
+   "sideA": "IND",
+   "sideB": "UCLA",
+   "lines": {
+    "CBS": {
+     "value": -13.5,
+     "open": -13.5
+    },
+    "SBD": {
+     "value": -13.5,
+     "open": -13.5
+    }
+   },
+   "conferences": [
+    "Big Ten",
+    "Big Ten"
+   ],
+   "ranked": true,
+   "kickoffTs": 1796518800000,
+   "publicPctA": 0
+  },
+  "CFB|UND @ MER": {
+   "sport": "CFB",
+   "matchup": "UND @ MER",
+   "sideA": "UND",
+   "sideB": "MER",
+   "lines": {
+    "SBD": {
+     "value": -12,
+     "open": -12.5
+    }
+   },
+   "conferences": [],
+   "kickoffTs": 1796490000000,
+   "publicPctA": 0
+  },
+  "CFB|TNTC @ YSU": {
+   "sport": "CFB",
+   "matchup": "TNTC @ YSU",
+   "sideA": "TNTC",
+   "sideB": "YSU",
+   "lines": {
+    "SBD": {
+     "value": 10.5,
+     "open": 11
+    }
+   },
+   "conferences": [],
+   "kickoffTs": 1796490000000,
+   "publicPctA": 0
+  },
+  "CFB|LEH @ SFA": {
+   "sport": "CFB",
+   "matchup": "LEH @ SFA",
+   "sideA": "LEH",
+   "sideB": "SFA",
+   "lines": {
+    "SBD": {
+     "value": 13,
+     "open": 12.5
+    }
+   },
+   "conferences": [],
+   "kickoffTs": 1796497200000,
+   "publicPctA": 0
+  },
+  "CFB|PEAY @ LAM": {
+   "sport": "CFB",
+   "matchup": "PEAY @ LAM",
+   "sideA": "PEAY",
+   "sideB": "LAM",
+   "lines": {
+    "SBD": {
+     "value": 1.5,
+     "open": 1.5
+    }
+   },
+   "conferences": [],
+   "kickoffTs": 1796497200000,
+   "publicPctA": 0
+  },
+  "CFB|HARV @ MTST": {
+   "sport": "CFB",
+   "matchup": "HARV @ MTST",
+   "sideA": "HARV",
+   "sideB": "MTST",
+   "lines": {
+    "SBD": {
+     "value": 16.5,
+     "open": 16.5
+    }
+   },
+   "conferences": [],
+   "kickoffTs": 1796500800000,
+   "publicPctA": 0
+  },
+  "CFB|WEB @ SDST": {
+   "sport": "CFB",
+   "matchup": "WEB @ SDST",
+   "sideA": "WEB",
+   "sideB": "SDST",
+   "lines": {
+    "SBD": {
+     "value": 16.5,
+     "open": 16.5
+    }
+   },
+   "conferences": [],
+   "kickoffTs": 1796500800000,
+   "publicPctA": 0
+  },
+  "CFB|MONT @ TARL": {
+   "sport": "CFB",
+   "matchup": "MONT @ TARL",
+   "sideA": "MONT",
+   "sideB": "TARL",
+   "lines": {
+    "SBD": {
+     "value": 5,
+     "open": 4.5
+    }
+   },
+   "conferences": [],
+   "kickoffTs": 1796504400000,
+   "publicPctA": 0
+  },
+  "CFB|NAU @ SDAK": {
+   "sport": "CFB",
+   "matchup": "NAU @ SDAK",
+   "sideA": "NAU",
+   "sideB": "SDAK",
+   "lines": {
+    "SBD": {
+     "value": 9.5,
+     "open": 9.5
+    }
+   },
+   "conferences": [],
+   "kickoffTs": 1796526000000,
    "publicPctA": 0
   }
  }
