@@ -7,21 +7,31 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -2,
+        "value": -1.5,
         "open": -1.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": -2.5,
+        "value": -1.5,
         "open": 1,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Thu, Dec 3, 2026 · 7:15 PM CT",
     "kickoffTs": 1796346900000,
-    "public": 63.3,
+    "public": 59.6,
     "injuriesA": [
+      {
+        "name": "T. Smith",
+        "position": "G",
+        "status": "Out"
+      },
+      {
+        "name": "J. Moore",
+        "position": "OT",
+        "status": "Out"
+      },
       {
         "name": "B. VanSumeren",
         "position": "RB",
@@ -37,20 +47,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -5.5,
+        "value": -4.5,
         "open": -3.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": -5.5,
+        "value": -5,
         "open": -3.5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 86.9
+    "public": 86.7
   },
   {
     "matchup": "JAC @ CHI",
@@ -60,20 +70,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 3.5,
+        "value": 3,
         "open": 3,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": 3.5,
+        "value": 3,
         "open": 3,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 56.9,
+    "public": 53.7,
     "injuriesB": [
       {
         "name": "C. Loveland",
@@ -95,20 +105,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -6.5,
+        "value": -7,
         "open": -5.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": -6.5,
+        "value": -7,
         "open": -5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 76.1,
+    "public": 74.6,
     "injuriesB": [
       {
         "name": "M. Burton",
@@ -125,20 +135,27 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -6.5,
+        "value": -5.5,
         "open": -5.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": -6.5,
+        "value": -6,
         "open": -5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 77.7
+    "public": 81.3,
+    "injuriesB": [
+      {
+        "name": "T. Shough",
+        "position": "QB",
+        "status": "Out"
+      }
+    ]
   },
   {
     "matchup": "SF @ NYG",
@@ -148,7 +165,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -6.5,
+        "value": -6,
         "open": -5.5,
         "openTimestamp": 1796000555000
       },
@@ -161,7 +178,7 @@
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 74
+    "public": 68.1
   },
   {
     "matchup": "LAC @ TB",
@@ -171,20 +188,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 7,
+        "value": 6.5,
         "open": 5.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": 7,
+        "value": 6.5,
         "open": 2.5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 28.3
+    "public": 24
   },
   {
     "matchup": "WAS @ TEN",
@@ -194,20 +211,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -4.5,
+        "value": -3.5,
         "open": -4.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": -4.5,
+        "value": -4,
         "open": -3.5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 77.5,
+    "public": 76.9,
     "injuriesB": [
       {
         "name": "J. Williams",
@@ -237,7 +254,7 @@
     ],
     "kickoff": "Sun, Dec 6, 2026 · 3:05 PM CT",
     "kickoffTs": 1796591100000,
-    "public": 77.2,
+    "public": 76.1,
     "injuriesB": [
       {
         "name": "M. Wilson",
@@ -267,7 +284,7 @@
     ],
     "kickoff": "Sun, Dec 6, 2026 · 3:05 PM CT",
     "kickoffTs": 1796591100000,
-    "public": 38.7
+    "public": 32.1
   },
   {
     "matchup": "CAR @ MIN",
@@ -277,20 +294,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 6.5,
+        "value": 7,
         "open": 5.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": 6.5,
+        "value": 7,
         "open": 4.5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 3:25 PM CT",
     "kickoffTs": 1796592300000,
-    "public": 38.6
+    "public": 43.5
   },
   {
     "matchup": "BUF @ NE",
@@ -313,7 +330,7 @@
     ],
     "kickoff": "Sun, Dec 6, 2026 · 3:25 PM CT",
     "kickoffTs": 1796592300000,
-    "public": 79.8
+    "public": 78.3
   },
   {
     "matchup": "HOU @ PIT",
@@ -336,7 +353,7 @@
     ],
     "kickoff": "Sun, Dec 6, 2026 · 7:20 PM CT",
     "kickoffTs": 1796606400000,
-    "public": 38.6
+    "public": 46.5
   },
   {
     "matchup": "DAL @ SEA",
@@ -359,7 +376,7 @@
     ],
     "kickoff": "Mon, Dec 7, 2026 · 7:15 PM CT",
     "kickoffTs": 1796692500000,
-    "public": 65.3,
+    "public": 64.3,
     "injuriesB": [
       {
         "name": "S. Darnold",
@@ -382,14 +399,14 @@
       },
       {
         "book": "SBD",
-        "value": 13,
+        "value": 13.5,
         "open": 13,
         "openTimestamp": 1796079874000
       }
     ],
     "kickoff": "Fri, Dec 4, 2026 · 5:00 PM CT",
     "kickoffTs": 1796425200000,
-    "public": 36.7,
+    "public": 44.7,
     "conferences": [],
     "rankB": 22,
     "ranked": true
@@ -402,20 +419,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 2.5,
+        "value": 3,
         "open": 3,
         "openTimestamp": 1795366291000
       },
       {
         "book": "SBD",
-        "value": 2.5,
+        "value": 3,
         "open": 3.5,
         "openTimestamp": 1795366291000
       }
     ],
     "kickoff": "Fri, Dec 4, 2026 · 6:00 PM CT",
     "kickoffTs": 1796428800000,
-    "public": 39.8,
+    "public": 36.2,
     "conferences": []
   },
   {
@@ -426,7 +443,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 17,
+        "value": 17.5,
         "open": 14.5,
         "openTimestamp": 1794774731000
       },
@@ -439,7 +456,7 @@
     ],
     "kickoff": "Fri, Dec 4, 2026 · 7:00 PM CT",
     "kickoffTs": 1796432400000,
-    "public": 0,
+    "public": 45.8,
     "conferences": [],
     "rankB": 23,
     "ranked": true
@@ -452,7 +469,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 3,
+        "value": 2.5,
         "open": 2.5,
         "openTimestamp": 1795948387000
       },
@@ -465,7 +482,7 @@
     ],
     "kickoff": "Fri, Dec 4, 2026 · 7:00 PM CT",
     "kickoffTs": 1796432400000,
-    "public": 22.2,
+    "public": 22.5,
     "conferences": [
       "Big 12",
       "Big 12"
@@ -482,7 +499,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 7,
+        "value": 7.5,
         "open": 6.5,
         "openTimestamp": 1792298440000
       }
@@ -503,14 +520,14 @@
       },
       {
         "book": "SBD",
-        "value": 3.5,
+        "value": 3,
         "open": 3,
         "openTimestamp": 1795948387000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 11:00 AM CT",
     "kickoffTs": 1796490000000,
-    "public": 42.3,
+    "public": 44.2,
     "conferences": [
       "ACC",
       "ACC"
@@ -527,7 +544,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -7,
+        "value": -7.5,
         "open": -7,
         "openTimestamp": 1795948387000
       },
@@ -540,7 +557,7 @@
     ],
     "kickoff": "Sat, Dec 5, 2026 · 11:00 AM CT",
     "kickoffTs": 1796490000000,
-    "public": 35.3,
+    "public": 34.5,
     "conferences": []
   },
   {
@@ -551,20 +568,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 9.5,
+        "value": 8.5,
         "open": 7.5,
         "openTimestamp": 1796079874000
       },
       {
         "book": "SBD",
-        "value": 9.5,
+        "value": 8,
         "open": 7.5,
         "openTimestamp": 1796079874000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 3:00 PM CT",
     "kickoffTs": 1796504400000,
-    "public": 40,
+    "public": 42.2,
     "conferences": [
       "SEC",
       "SEC"
@@ -581,21 +598,49 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 7,
+        "value": 6.5,
         "open": 7.5,
         "openTimestamp": 1794149033000
       },
       {
         "book": "SBD",
-        "value": 7,
+        "value": 6.5,
         "open": 7.5,
         "openTimestamp": 1794149033000
       }
     ],
     "kickoff": "Sat, Dec 5, 2026 · 7:00 PM CT",
     "kickoffTs": 1796518800000,
-    "public": 54.4,
+    "public": 56.5,
     "conferences": []
+  },
+  {
+    "matchup": "UCLA @ IND",
+    "sport": "CFB",
+    "sideA": "UCLA",
+    "sideB": "IND",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 14,
+        "open": 13.5
+      },
+      {
+        "book": "SBD",
+        "value": 14,
+        "open": 8.5
+      }
+    ],
+    "kickoff": "Sat, Dec 5, 2026 · 7:00 PM CT",
+    "kickoffTs": 1796518800000,
+    "public": 40,
+    "conferences": [
+      "Big Ten",
+      "Big Ten"
+    ],
+    "rankA": 15,
+    "rankB": 10,
+    "ranked": true
   },
   {
     "matchup": "NDSU @ UNM",
@@ -612,7 +657,7 @@
     ],
     "kickoff": "Fri, Dec 4, 2026 · 8:00 PM CT",
     "kickoffTs": 1796436000000,
-    "public": 45.8,
+    "public": 52.1,
     "conferences": []
   },
   {
@@ -634,30 +679,6 @@
     "conferences": []
   },
   {
-    "matchup": "IND @ UCLA",
-    "sport": "CFB",
-    "sideA": "IND",
-    "sideB": "UCLA",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": -14,
-        "open": -13.5,
-        "openTimestamp": 1795948387000
-      }
-    ],
-    "kickoff": "Sat, Dec 5, 2026 · 7:00 PM CT",
-    "kickoffTs": 1796518800000,
-    "public": 48.9,
-    "conferences": [
-      "Big Ten",
-      "Big Ten"
-    ],
-    "rankA": 10,
-    "rankB": 15,
-    "ranked": true
-  },
-  {
     "matchup": "UND @ MER",
     "sport": "CFB",
     "sideA": "UND",
@@ -665,7 +686,7 @@
     "lines": [
       {
         "book": "SBD",
-        "value": -8,
+        "value": -7,
         "open": -11,
         "openTimestamp": 1795948387000
       }
@@ -701,7 +722,7 @@
     "lines": [
       {
         "book": "SBD",
-        "value": 16,
+        "value": 16.5,
         "open": 14,
         "openTimestamp": 1795948387000
       }
@@ -719,7 +740,7 @@
     "lines": [
       {
         "book": "SBD",
-        "value": -0.5,
+        "value": -1.5,
         "open": 0.5,
         "openTimestamp": 1795948387000
       }
@@ -755,7 +776,7 @@
     "lines": [
       {
         "book": "SBD",
-        "value": 19.5,
+        "value": 21,
         "open": 18,
         "openTimestamp": 1795948387000
       }
@@ -791,7 +812,7 @@
     "lines": [
       {
         "book": "SBD",
-        "value": 9,
+        "value": 8.5,
         "open": 9.5,
         "openTimestamp": 1795948387000
       }
@@ -11788,6 +11809,13 @@
     "matchup": "TEX @ UGA",
     "kickoff": "Sat, Dec 5, 2026 · 3:00 PM CT",
     "kickoffTs": 1796504400000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "IND @ UCLA",
+    "kickoff": "Sat, Dec 5, 2026 · 7:00 PM CT",
+    "kickoffTs": 1796518800000,
     "lines": [],
     "kickoffOnly": true
   }
