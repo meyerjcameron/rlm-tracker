@@ -5965,7 +5965,7 @@
    },
    "conferences": [],
    "kickoffTs": 1797105600000,
-   "publicPctA": 0
+   "publicPctA": 27.8
   },
   "CFB|HOW @ RUT": {
    "final": true,
@@ -30309,46 +30309,50 @@
    "result": "win"
   },
   "CFB|WAKE @ MIAMI": {
+   "final": true,
    "sport": "CFB",
    "matchup": "WAKE @ MIAMI",
    "sideA": "WAKE",
    "sideB": "MIAMI",
-   "lines": {
-    "CBS": {
-     "value": 3,
-     "open": 2.5
-    },
-    "SBD": {
-     "value": 3,
-     "open": 3
-    }
-   },
    "conferences": [
     "ACC",
     "ACC"
    ],
    "ranked": true,
    "kickoffTs": 1796490000000,
-   "publicPctA": 41.4
+   "score": {
+    "a": 34,
+    "b": 31
+   },
+   "openAvg": 2.5,
+   "closeAvg": 3.25,
+   "publicPctA": 41.4,
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "sharpSide": "MIAMI",
+   "result": "loss"
   },
   "CFB|TOLEDO @ BUFF": {
+   "final": true,
    "sport": "CFB",
    "matchup": "TOLEDO @ BUFF",
    "sideA": "TOLEDO",
    "sideB": "BUFF",
-   "lines": {
-    "CBS": {
-     "value": -7.5,
-     "open": -7
-    },
-    "SBD": {
-     "value": -7.5,
-     "open": -7
-    }
-   },
    "conferences": [],
    "kickoffTs": 1796490000000,
-   "publicPctA": 38.7
+   "score": {
+    "a": 17,
+    "b": 16
+   },
+   "openAvg": -7,
+   "closeAvg": -7.5,
+   "publicPctA": 38.7,
+   "movementSide": "A",
+   "publicMajority": "B",
+   "isRlm": true,
+   "sharpSide": "TOLEDO",
+   "result": "loss"
   },
   "CFB|IND @ UCLA": {
    "sport": "CFB",
@@ -30565,7 +30569,7 @@
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 62.9
+   "publicPctA": 62.3
   },
   "NFL|GB @ NO": {
    "sport": "NFL",
@@ -30592,16 +30596,16 @@
    "sideB": "NYG",
    "lines": {
     "SBD": {
-     "value": -6.5,
+     "value": -7,
      "open": -5
     },
     "CBS": {
-     "value": -6.5,
+     "value": -7,
      "open": -5.5
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 67.7
+   "publicPctA": 68
   },
   "NFL|LAC @ TB": {
    "sport": "NFL",
@@ -30610,7 +30614,7 @@
    "sideB": "TB",
    "lines": {
     "SBD": {
-     "value": 6,
+     "value": 5.5,
      "open": 2.5
     },
     "CBS": {
@@ -30619,7 +30623,7 @@
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 20.8
+   "publicPctA": 22.4
   },
   "NFL|WAS @ TEN": {
    "sport": "NFL",
@@ -30637,7 +30641,7 @@
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 78.5
+   "publicPctA": 78.8
   },
   "NFL|PHI @ ARI": {
    "sport": "NFL",
@@ -30646,7 +30650,7 @@
    "sideB": "ARI",
    "lines": {
     "SBD": {
-     "value": -3.5,
+     "value": -4,
      "open": -5
     },
     "CBS": {
@@ -30655,7 +30659,7 @@
     }
    },
    "kickoffTs": 1796591100000,
-   "publicPctA": 78.8
+   "publicPctA": 78.3
   },
   "NFL|MIA @ DEN": {
    "sport": "NFL",
@@ -30673,7 +30677,7 @@
     }
    },
    "kickoffTs": 1796591100000,
-   "publicPctA": 36.5
+   "publicPctA": 35.7
   },
   "NFL|CAR @ MIN": {
    "sport": "NFL",
@@ -30691,7 +30695,7 @@
     }
    },
    "kickoffTs": 1796592300000,
-   "publicPctA": 39
+   "publicPctA": 41.3
   },
   "NFL|BUF @ NE": {
    "sport": "NFL",
@@ -30709,7 +30713,7 @@
     }
    },
    "kickoffTs": 1796592300000,
-   "publicPctA": 70.8
+   "publicPctA": 70.9
   },
   "NFL|HOU @ PIT": {
    "sport": "NFL",
@@ -30727,7 +30731,7 @@
     }
    },
    "kickoffTs": 1796606400000,
-   "publicPctA": 57.6
+   "publicPctA": 58.2
   },
   "CFB|JAXST @ LIB": {
    "final": true,
@@ -30758,11 +30762,11 @@
    "sideB": "UGA",
    "lines": {
     "CBS": {
-     "value": 8.5,
+     "value": 7.5,
      "open": 7.5
     },
     "SBD": {
-     "value": 8,
+     "value": 7.5,
      "open": 7.5
     }
    },
@@ -30772,7 +30776,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1796504400000,
-   "publicPctA": 46.4
+   "publicPctA": 48.6
   },
   "NFL|DAL @ SEA": {
    "sport": "NFL",
@@ -30781,16 +30785,16 @@
    "sideB": "SEA",
    "lines": {
     "CBS": {
-     "value": 6.5,
+     "value": 7,
      "open": 6.5
     },
     "SBD": {
-     "value": 6.5,
+     "value": 7,
      "open": 5.5
     }
    },
    "kickoffTs": 1796692500000,
-   "publicPctA": 67.2
+   "publicPctA": 65.8
   },
   "CFB|UCLA @ IND": {
    "sport": "CFB",
@@ -30813,7 +30817,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1796518800000,
-   "publicPctA": 54.6
+   "publicPctA": 58.6
   }
  }
 }
