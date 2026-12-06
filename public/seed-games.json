@@ -13,14 +13,21 @@
       },
       {
         "book": "SBD",
-        "value": -6.5,
+        "value": -8,
         "open": -3.5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 86.7
+    "public": 84.7,
+    "injuriesB": [
+      {
+        "name": "M. Penix Jr.",
+        "position": "QB",
+        "status": "Out"
+      }
+    ]
   },
   {
     "matchup": "JAC @ CHI",
@@ -36,42 +43,15 @@
       },
       {
         "book": "SBD",
-        "value": 3,
+        "value": 1,
         "open": 3,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 44.3,
-    "injuriesA": [
-      {
-        "name": "P. Washington",
-        "position": "WR",
-        "status": "Out"
-      },
-      {
-        "name": "W. Milum",
-        "position": "OT",
-        "status": "Out"
-      },
-      {
-        "name": "B. Tuten",
-        "position": "RB",
-        "status": "Out"
-      },
-      {
-        "name": "B. Strange",
-        "position": "TE",
-        "status": "Out"
-      }
-    ],
+    "public": 45.7,
     "injuriesB": [
-      {
-        "name": "C. Loveland",
-        "position": "TE",
-        "status": "Out"
-      },
       {
         "name": "N. Sewell",
         "position": "LB",
@@ -87,27 +67,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -7,
+        "value": -6.5,
         "open": -5.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": -7,
+        "value": -5.5,
         "open": -5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 63.8,
-    "injuriesA": [
-      {
-        "name": "D. Knight Jr.",
-        "position": "LB",
-        "status": "Out"
-      }
-    ],
+    "public": 62.5,
     "injuriesB": [
       {
         "name": "M. Burton",
@@ -124,27 +97,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -6,
+        "value": -5.5,
         "open": -5.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": -6,
+        "value": -8,
         "open": -5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 86.5,
-    "injuriesB": [
-      {
-        "name": "T. Shough",
-        "position": "QB",
-        "status": "Out"
-      }
-    ]
+    "public": 85
   },
   {
     "matchup": "SF @ NYG",
@@ -154,27 +120,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -7.5,
+        "value": -7,
         "open": -5.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": -7.5,
+        "value": -8.5,
         "open": -5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 70.1,
-    "injuriesB": [
-      {
-        "name": "C. Skattebo",
-        "position": "RB",
-        "status": "Out"
-      }
-    ]
+    "public": 70.2
   },
   {
     "matchup": "LAC @ TB",
@@ -184,34 +143,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 5.5,
+        "value": 6,
         "open": 5.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": 5.5,
+        "value": 6,
         "open": 2.5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 24.8,
-    "injuriesA": [
-      {
-        "name": "D. Henley",
-        "position": "LB",
-        "status": "Out"
-      }
-    ],
-    "injuriesB": [
-      {
-        "name": "A. Winfield Jr.",
-        "position": "SAF",
-        "status": "Out"
-      }
-    ]
+    "public": 25.7
   },
   {
     "matchup": "WAS @ TEN",
@@ -227,32 +172,22 @@
       },
       {
         "book": "SBD",
-        "value": -3.5,
+        "value": -5.5,
         "open": -3.5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 12:00 PM CT",
     "kickoffTs": 1796580000000,
-    "public": 75.4,
+    "public": 71.9,
     "injuriesA": [
       {
-        "name": "A. Robertson",
-        "position": "CB",
+        "name": "J. Daniels",
+        "position": "QB",
         "status": "Out"
       }
     ],
     "injuriesB": [
-      {
-        "name": "C. Zavala",
-        "position": "G",
-        "status": "Out"
-      },
-      {
-        "name": "D. Moore Jr.",
-        "position": "OT",
-        "status": "Out"
-      },
       {
         "name": "J. Williams",
         "position": "LB",
@@ -281,30 +216,8 @@
     ],
     "kickoff": "Sun, Dec 6, 2026 · 3:05 PM CT",
     "kickoffTs": 1796591100000,
-    "public": 74.9,
-    "injuriesA": [
-      {
-        "name": "J. Jones",
-        "position": "DB",
-        "status": "Out"
-      },
-      {
-        "name": "D. Goedert",
-        "position": "TE",
-        "status": "Out"
-      },
-      {
-        "name": "M. Epps",
-        "position": "SAF",
-        "status": "Out"
-      }
-    ],
+    "public": 73.4,
     "injuriesB": [
-      {
-        "name": "C. Beck",
-        "position": "QB",
-        "status": "Out"
-      },
       {
         "name": "M. Wilson",
         "position": "WR",
@@ -333,7 +246,7 @@
     ],
     "kickoff": "Sun, Dec 6, 2026 · 3:05 PM CT",
     "kickoffTs": 1796591100000,
-    "public": 36.7
+    "public": 40.3
   },
   {
     "matchup": "CAR @ MIN",
@@ -349,26 +262,14 @@
       },
       {
         "book": "SBD",
-        "value": 7,
+        "value": 6.5,
         "open": 4.5,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 3:25 PM CT",
     "kickoffTs": 1796592300000,
-    "public": 48,
-    "injuriesB": [
-      {
-        "name": "I. Rodgers",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "name": "B. Cashman",
-        "position": "LB",
-        "status": "Out"
-      }
-    ]
+    "public": 51.3
   },
   {
     "matchup": "BUF @ NE",
@@ -378,32 +279,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -8.5,
+        "value": -8,
         "open": -12.5,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": -9,
+        "value": -8.5,
         "open": -8,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 3:25 PM CT",
     "kickoffTs": 1796592300000,
-    "public": 74,
-    "injuriesB": [
-      {
-        "name": "C. Davis III",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "name": "C. Barmore",
-        "position": "DT",
-        "status": "Out"
-      }
-    ]
+    "public": 74.3
   },
   {
     "matchup": "HOU @ PIT",
@@ -413,20 +302,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -2.5,
+        "value": -2,
         "open": -3,
         "openTimestamp": 1796000555000
       },
       {
         "book": "SBD",
-        "value": -2.5,
+        "value": -2,
         "open": -2,
         "openTimestamp": 1796000555000
       }
     ],
     "kickoff": "Sun, Dec 6, 2026 · 7:20 PM CT",
     "kickoffTs": 1796606400000,
-    "public": 56.6,
+    "public": 53.9,
     "injuriesA": [
       {
         "name": "J. Hansen",
@@ -454,14 +343,14 @@
       },
       {
         "book": "SBD",
-        "value": 7,
+        "value": 6.5,
         "open": 5.5,
         "openTimestamp": 1796126055000
       }
     ],
     "kickoff": "Mon, Dec 7, 2026 · 7:15 PM CT",
     "kickoffTs": 1796692500000,
-    "public": 65.5,
+    "public": 65,
     "injuriesA": [
       {
         "name": "J. Ferguson",
@@ -471,13 +360,13 @@
     ],
     "injuriesB": [
       {
-        "name": "J. Reed",
-        "position": "DT",
+        "name": "A. Lucas",
+        "position": "OT",
         "status": "Out"
       },
       {
-        "name": "A. Lucas",
-        "position": "OT",
+        "name": "J. Reed",
+        "position": "DT",
         "status": "Out"
       },
       {
@@ -535,7 +424,7 @@
     ],
     "kickoff": "Sat, Dec 12, 2026 · 2:00 PM CT",
     "kickoffTs": 1797105600000,
-    "public": 24,
+    "public": 23.5,
     "conferences": []
   },
   {
