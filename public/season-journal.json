@@ -5961,11 +5961,15 @@
     "SBD": {
      "value": 0.5,
      "open": 0
+    },
+    "CBS": {
+     "value": 1.5,
+     "open": -2.5
     }
    },
    "conferences": [],
    "kickoffTs": 1797105600000,
-   "publicPctA": 27.8
+   "publicPctA": 27.5
   },
   "CFB|HOW @ RUT": {
    "final": true,
@@ -30524,7 +30528,7 @@
    "sideB": "ATL",
    "lines": {
     "SBD": {
-     "value": -6.5,
+     "value": -7.5,
      "open": -3.5
     },
     "CBS": {
@@ -30533,7 +30537,7 @@
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 86.6
+   "publicPctA": 86.8
   },
   "NFL|JAC @ CHI": {
    "sport": "NFL",
@@ -30542,7 +30546,7 @@
    "sideB": "CHI",
    "lines": {
     "SBD": {
-     "value": 3,
+     "value": 0,
      "open": 3
     },
     "CBS": {
@@ -30551,7 +30555,7 @@
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 45.8
+   "publicPctA": 45.7
   },
   "NFL|CIN @ CLE": {
    "sport": "NFL",
@@ -30560,7 +30564,7 @@
    "sideB": "CLE",
    "lines": {
     "SBD": {
-     "value": -7,
+     "value": -7.5,
      "open": -5
     },
     "CBS": {
@@ -30569,7 +30573,7 @@
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 62.3
+   "publicPctA": 61.9
   },
   "NFL|GB @ NO": {
    "sport": "NFL",
@@ -30578,7 +30582,7 @@
    "sideB": "NO",
    "lines": {
     "SBD": {
-     "value": -6,
+     "value": -3,
      "open": -5
     },
     "CBS": {
@@ -30587,7 +30591,7 @@
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 85.8
+   "publicPctA": 86.5
   },
   "NFL|SF @ NYG": {
    "sport": "NFL",
@@ -30596,16 +30600,16 @@
    "sideB": "NYG",
    "lines": {
     "SBD": {
-     "value": -7,
+     "value": -4.5,
      "open": -5
     },
     "CBS": {
-     "value": -7,
+     "value": -7.5,
      "open": -5.5
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 68
+   "publicPctA": 68.6
   },
   "NFL|LAC @ TB": {
    "sport": "NFL",
@@ -30614,7 +30618,7 @@
    "sideB": "TB",
    "lines": {
     "SBD": {
-     "value": 5.5,
+     "value": 8.5,
      "open": 2.5
     },
     "CBS": {
@@ -30623,7 +30627,7 @@
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 22.4
+   "publicPctA": 22.7
   },
   "NFL|WAS @ TEN": {
    "sport": "NFL",
@@ -30632,7 +30636,7 @@
    "sideB": "TEN",
    "lines": {
     "SBD": {
-     "value": -3.5,
+     "value": -7.5,
      "open": -3.5
     },
     "CBS": {
@@ -30641,7 +30645,7 @@
     }
    },
    "kickoffTs": 1796580000000,
-   "publicPctA": 78.8
+   "publicPctA": 79
   },
   "NFL|PHI @ ARI": {
    "sport": "NFL",
@@ -30650,7 +30654,7 @@
    "sideB": "ARI",
    "lines": {
     "SBD": {
-     "value": -4,
+     "value": -5,
      "open": -5
     },
     "CBS": {
@@ -30659,7 +30663,7 @@
     }
    },
    "kickoffTs": 1796591100000,
-   "publicPctA": 78.3
+   "publicPctA": 78.5
   },
   "NFL|MIA @ DEN": {
    "sport": "NFL",
@@ -30677,7 +30681,7 @@
     }
    },
    "kickoffTs": 1796591100000,
-   "publicPctA": 35.7
+   "publicPctA": 35.9
   },
   "NFL|CAR @ MIN": {
    "sport": "NFL",
@@ -30686,7 +30690,7 @@
    "sideB": "MIN",
    "lines": {
     "SBD": {
-     "value": 7,
+     "value": 11.5,
      "open": 4.5
     },
     "CBS": {
@@ -30695,7 +30699,7 @@
     }
    },
    "kickoffTs": 1796592300000,
-   "publicPctA": 41.3
+   "publicPctA": 42.5
   },
   "NFL|BUF @ NE": {
    "sport": "NFL",
@@ -30704,7 +30708,7 @@
    "sideB": "NE",
    "lines": {
     "SBD": {
-     "value": -9,
+     "value": -12.5,
      "open": -8
     },
     "CBS": {
@@ -30713,7 +30717,7 @@
     }
    },
    "kickoffTs": 1796592300000,
-   "publicPctA": 70.9
+   "publicPctA": 71.3
   },
   "NFL|HOU @ PIT": {
    "sport": "NFL",
@@ -30722,7 +30726,7 @@
    "sideB": "PIT",
    "lines": {
     "SBD": {
-     "value": -2,
+     "value": -4.5,
      "open": -2
     },
     "CBS": {
@@ -30789,12 +30793,12 @@
      "open": 6.5
     },
     "SBD": {
-     "value": 7,
+     "value": 10.5,
      "open": 5.5
     }
    },
    "kickoffTs": 1796692500000,
-   "publicPctA": 65.8
+   "publicPctA": 65.2
   },
   "CFB|UCLA @ IND": {
    "sport": "CFB",
