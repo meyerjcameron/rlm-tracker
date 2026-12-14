@@ -18,6 +18,12 @@ import { forEachSeedCommit } from './history.mjs';
 // live. Matches the client's old WEEK1_BACKFILLED_MATCHUPS exclusion.
 const TRACKING_START_TS = Date.parse('2026-09-15T05:00:00Z');
 
+// A starter ruled Out on either side can explain a line move on its own, so
+// the game isn't a clean RLM read. IR only counts for a QB -- a long-term IR
+// player isn't news to the market.
+const isDisqualifyingInjury = (p) => p.status === 'Out' || (p.status === 'IR' && p.position === 'QB');
+const injuryFlag = (s) => [...(s.injuriesA || []), ...(s.injuriesB || [])].some(isDisqualifyingInjury);
+
 const avg = (a) => a.reduce((x, y) => x + y, 0) / a.length;
 
 function finalize(state, score) {
@@ -60,6 +66,7 @@ function finalize(state, score) {
     movementSide,
     publicMajority: majority,
     isRlm,
+    injuryExcluded: Boolean(state.injuryExcluded),
     sharpSide: movementSide === 'A' ? sideA : movementSide === 'B' ? sideB : null,
     result,
   };
@@ -85,6 +92,9 @@ export function updateJournal(journal, seeds) {
     }
     if (s.kickoffTs !== undefined) state.kickoffTs = s.kickoffTs;
     if (s.public !== undefined) state.publicPctA = s.public;
+    // Latest report wins (the feed only lists injuries while they're current).
+    // A final-score row may omit the report entirely; keep the last known flag then.
+    if (!s.score || s.injuriesA || s.injuriesB) state.injuryExcluded = injuryFlag(s);
 
     journal.games[key] = s.score ? (finalize(state, s.score) || state) : state;
   }

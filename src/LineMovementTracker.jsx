@@ -417,7 +417,7 @@ function migrateGame(g) {
 // Flip to true to grade the Season Journal from the scraper's frozen
 // public/season-journal.json (identical on every device) instead of each
 // browser's own snapshots.
-const USE_FROZEN_JOURNAL = false;
+const USE_FROZEN_JOURNAL = true;
 
 export default function LineMovementTracker() {
   const [games, setGames] = useState([]);
@@ -819,7 +819,7 @@ export default function LineMovementTracker() {
   const rlmInfo = (g) => {
     if (journalMap) {
       const e = journalMap[`${g.sport}|${g.matchup}`];
-      if (!e || !e.final || !e.isRlm) return null;
+      if (!e || !e.final || !e.isRlm || e.injuryExcluded) return null;
       const result = g.result ?? e.result;
       return result ? { result, sharpSide: e.sharpSide } : null;
     }
@@ -836,7 +836,7 @@ export default function LineMovementTracker() {
     // device would undercount.
     const localByKey = new Map(games.map((g) => [`${g.sport}|${g.matchup}`, g]));
     Object.entries(journalMap).forEach(([key, e]) => {
-      if (!e.final || !e.isRlm || e.sport !== sportTab) return;
+      if (!e.final || !e.isRlm || e.injuryExcluded || e.sport !== sportTab) return;
       if (sportTab === 'CFB' && cfbFilter !== 'ALL') {
         if (cfbFilter === 'Top 25' ? !e.ranked : !(Array.isArray(e.conferences) && e.conferences.includes(cfbFilter))) return;
       }
