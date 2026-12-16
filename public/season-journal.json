@@ -20323,7 +20323,7 @@
    "lines": {
     "SBD": {
      "value": 11,
-     "open": 11.5
+     "open": 11
     }
    },
    "conferences": [],
@@ -32838,7 +32838,7 @@
    },
    "conferences": [],
    "kickoffTs": 1797467400000,
-   "publicPctA": 47.6,
+   "publicPctA": 50,
    "injuryExcluded": false
   },
   "CFB|CONN @ FAU": {
@@ -32854,7 +32854,7 @@
    },
    "conferences": [],
    "kickoffTs": 1797609600000,
-   "publicPctA": 44,
+   "publicPctA": 44.2,
    "injuryExcluded": false
   },
   "CFB|CIN @ ALA": {
@@ -32874,7 +32874,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1797622200000,
-   "publicPctA": 23.2,
+   "publicPctA": 25.3,
    "injuryExcluded": false
   },
   "CFB|IND @ BYU": {
@@ -32897,7 +32897,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1797642000000,
-   "publicPctA": 69.6,
+   "publicPctA": 68.9,
    "injuryExcluded": false
   },
   "CFB|IOWA @ TENN": {
@@ -32911,7 +32911,7 @@
      "open": 5.5
     },
     "CBS": {
-     "value": 5,
+     "value": 4.5,
      "open": 5.5
     }
    },
@@ -32920,7 +32920,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1797699600000,
-   "publicPctA": 43,
+   "publicPctA": 43.2,
    "injuryExcluded": false
   },
   "CFB|BSU @ TEX": {
@@ -32939,7 +32939,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1797712200000,
-   "publicPctA": 64.7,
+   "publicPctA": 65.3,
    "injuryExcluded": false
   },
   "CFB|TTU @ MIA": {
@@ -32959,7 +32959,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1797726600000,
-   "publicPctA": 63.8,
+   "publicPctA": 62.1,
    "injuryExcluded": false
   },
   "CFB|APP @ MTU": {
@@ -32975,7 +32975,7 @@
    },
    "conferences": [],
    "kickoffTs": 1797868800000,
-   "publicPctA": 51.8,
+   "publicPctA": 54.3,
    "injuryExcluded": false
   },
   "CFB|WMU @ TXST": {
@@ -33011,44 +33011,48 @@
    "injuryExcluded": false
   },
   "CFB|KENSAW @ TULSA": {
+   "final": true,
    "sport": "CFB",
    "matchup": "KENSAW @ TULSA",
    "sideA": "KENSAW",
    "sideB": "TULSA",
-   "lines": {
-    "CBS": {
-     "value": 3.5,
-     "open": 7.5
-    },
-    "SBD": {
-     "value": 6.5,
-     "open": 7
-    }
-   },
    "conferences": [],
    "kickoffTs": 1797373800000,
+   "score": {
+    "a": 23,
+    "b": 29
+   },
+   "openAvg": 7.25,
+   "closeAvg": 5,
    "publicPctA": 48.5,
-   "injuryExcluded": false
+   "movementSide": "A",
+   "publicMajority": "B",
+   "isRlm": true,
+   "injuryExcluded": false,
+   "sharpSide": "KENSAW",
+   "result": "loss"
   },
   "CFB|BUFF @ NTEXAS": {
+   "final": true,
    "sport": "CFB",
    "matchup": "BUFF @ NTEXAS",
    "sideA": "BUFF",
    "sideB": "NTEXAS",
-   "lines": {
-    "CBS": {
-     "value": 13.5,
-     "open": 11.5
-    },
-    "SBD": {
-     "value": 11.5,
-     "open": 11.5
-    }
-   },
    "conferences": [],
    "kickoffTs": 1797386400000,
+   "score": {
+    "a": 35,
+    "b": 44
+   },
+   "openAvg": 11.5,
+   "closeAvg": 12.75,
    "publicPctA": 53.2,
-   "injuryExcluded": false
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "injuryExcluded": false,
+   "sharpSide": "NTEXAS",
+   "result": "loss"
   },
   "CFB|SALA @ FRESNO": {
    "sport": "CFB",
@@ -33204,7 +33208,7 @@
     }
    },
    "kickoffTs": 1797556500000,
-   "publicPctA": 82,
+   "publicPctA": 82.2,
    "injuryExcluded": false
   },
   "NFL|SEA @ PHI": {
@@ -33214,16 +33218,16 @@
    "sideB": "PHI",
    "lines": {
     "SBD": {
-     "value": -11,
+     "value": -11.5,
      "open": -4
     },
     "CBS": {
-     "value": -10.5,
+     "value": -11.5,
      "open": -7.5
     }
    },
    "kickoffTs": 1797717600000,
-   "publicPctA": 80.8,
+   "publicPctA": 82.6,
    "injuryExcluded": true
   },
   "NFL|CHI @ BUF": {
@@ -33233,16 +33237,16 @@
    "sideB": "BUF",
    "lines": {
     "SBD": {
-     "value": 2.5,
+     "value": 3,
      "open": 3
     },
     "CBS": {
-     "value": 2.5,
+     "value": 3,
      "open": 1.5
     }
    },
    "kickoffTs": 1797729600000,
-   "publicPctA": 59.8,
+   "publicPctA": 61.4,
    "injuryExcluded": true
   },
   "NFL|CIN @ CAR": {
@@ -33261,7 +33265,7 @@
     }
    },
    "kickoffTs": 1797789600000,
-   "publicPctA": 53.9,
+   "publicPctA": 54.7,
    "injuryExcluded": true
   },
   "NFL|MIA @ GB": {
@@ -33280,7 +33284,7 @@
     }
    },
    "kickoffTs": 1797789600000,
-   "publicPctA": 20.8,
+   "publicPctA": 20,
    "injuryExcluded": true
   },
   "NFL|JAC @ HOU": {
@@ -33299,7 +33303,7 @@
     }
    },
    "kickoffTs": 1797789600000,
-   "publicPctA": 77.4,
+   "publicPctA": 80.4,
    "injuryExcluded": false
   },
   "NFL|CLE @ NYG": {
@@ -33318,7 +33322,7 @@
     }
    },
    "kickoffTs": 1797789600000,
-   "publicPctA": 66.5,
+   "publicPctA": 69.2,
    "injuryExcluded": false
   },
   "NFL|BAL @ PIT": {
@@ -33337,7 +33341,7 @@
     }
    },
    "kickoffTs": 1797789600000,
-   "publicPctA": 43.7,
+   "publicPctA": 45,
    "injuryExcluded": false
   },
   "NFL|NO @ TB": {
@@ -33356,7 +33360,7 @@
     }
    },
    "kickoffTs": 1797789600000,
-   "publicPctA": 38.8,
+   "publicPctA": 36.9,
    "injuryExcluded": true
   },
   "NFL|IND @ TEN": {
@@ -33375,7 +33379,7 @@
     }
    },
    "kickoffTs": 1797789600000,
-   "publicPctA": 53.2,
+   "publicPctA": 55.8,
    "injuryExcluded": false
   },
   "NFL|ATL @ WAS": {
@@ -33394,7 +33398,7 @@
     }
    },
    "kickoffTs": 1797789600000,
-   "publicPctA": 29.7,
+   "publicPctA": 29.4,
    "injuryExcluded": false
   },
   "NFL|NYJ @ ARI": {
@@ -33404,16 +33408,16 @@
    "sideB": "ARI",
    "lines": {
     "SBD": {
-     "value": -3.5,
+     "value": -4.5,
      "open": -2
     },
     "CBS": {
-     "value": -3.5,
+     "value": -4.5,
      "open": -3
     }
    },
    "kickoffTs": 1797800700000,
-   "publicPctA": 48.3,
+   "publicPctA": 48.4,
    "injuryExcluded": false
   },
   "NFL|DAL @ LAR": {
@@ -33432,7 +33436,7 @@
     }
    },
    "kickoffTs": 1797801900000,
-   "publicPctA": 52.6,
+   "publicPctA": 50.1,
    "injuryExcluded": false
   },
   "NFL|DEN @ LV": {
@@ -33451,7 +33455,7 @@
     }
    },
    "kickoffTs": 1797801900000,
-   "publicPctA": 61.9,
+   "publicPctA": 63.7,
    "injuryExcluded": false
   },
   "NFL|DET @ MIN": {
@@ -33470,7 +33474,7 @@
     }
    },
    "kickoffTs": 1797816000000,
-   "publicPctA": 73.4,
+   "publicPctA": 73.8,
    "injuryExcluded": false
   },
   "NFL|NE @ KC": {
@@ -33489,7 +33493,7 @@
     }
    },
    "kickoffTs": 1797902100000,
-   "publicPctA": 48.7,
+   "publicPctA": 48,
    "injuryExcluded": false
   },
   "CFB|SFA @ MTST": {
@@ -33499,8 +33503,8 @@
    "sideB": "MTST",
    "lines": {
     "SBD": {
-     "value": 8,
-     "open": 8.5
+     "value": 7.5,
+     "open": 8
     }
    },
    "conferences": [],
