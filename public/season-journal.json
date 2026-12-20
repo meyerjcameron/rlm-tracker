@@ -33270,156 +33270,172 @@
    "result": "win"
   },
   "NFL|CIN @ CAR": {
+   "final": true,
    "sport": "NFL",
    "matchup": "CIN @ CAR",
    "sideA": "CIN",
    "sideB": "CAR",
-   "lines": {
-    "SBD": {
-     "value": -4,
-     "open": -3
-    },
-    "CBS": {
-     "value": -3.5,
-     "open": -3.5
-    }
-   },
    "kickoffTs": 1797789600000,
+   "score": {
+    "a": 20,
+    "b": 45
+   },
+   "openAvg": -2.75,
+   "closeAvg": -3.75,
    "publicPctA": 65.2,
-   "injuryExcluded": false
+   "movementSide": "A",
+   "publicMajority": "A",
+   "isRlm": false,
+   "injuryExcluded": false,
+   "sharpSide": "CIN",
+   "result": "loss"
   },
   "NFL|MIA @ GB": {
+   "final": true,
    "sport": "NFL",
    "matchup": "MIA @ GB",
    "sideA": "MIA",
    "sideB": "GB",
-   "lines": {
-    "SBD": {
-     "value": 13.5,
-     "open": 13
-    },
-    "CBS": {
-     "value": 14,
-     "open": 14.5
-    }
-   },
    "kickoffTs": 1797789600000,
+   "score": {
+    "a": 7,
+    "b": 28
+   },
+   "openAvg": 11.75,
+   "closeAvg": 13.75,
    "publicPctA": 19,
-   "injuryExcluded": false
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "injuryExcluded": false,
+   "sharpSide": "GB",
+   "result": "win"
   },
   "NFL|JAC @ HOU": {
+   "final": true,
    "sport": "NFL",
    "matchup": "JAC @ HOU",
    "sideA": "JAC",
    "sideB": "HOU",
-   "lines": {
-    "SBD": {
-     "value": 4,
-     "open": 0.5
-    },
-    "CBS": {
-     "value": 4.5,
-     "open": -1.5
-    }
-   },
    "kickoffTs": 1797789600000,
+   "score": {
+    "a": 16,
+    "b": 10
+   },
+   "openAvg": 1.75,
+   "closeAvg": 4.25,
    "publicPctA": 52.4,
-   "injuryExcluded": false
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "injuryExcluded": false,
+   "sharpSide": "HOU",
+   "result": "loss"
   },
   "NFL|CLE @ NYG": {
+   "final": true,
    "sport": "NFL",
    "matchup": "CLE @ NYG",
    "sideA": "CLE",
    "sideB": "NYG",
-   "lines": {
-    "SBD": {
-     "value": 2.5,
-     "open": 3.5
-    },
-    "CBS": {
-     "value": 2.5,
-     "open": 3
-    }
-   },
    "kickoffTs": 1797789600000,
+   "score": {
+    "a": 13,
+    "b": 21
+   },
+   "openAvg": 4,
+   "closeAvg": 2.5,
    "publicPctA": 67.2,
-   "injuryExcluded": false
+   "movementSide": "A",
+   "publicMajority": "A",
+   "isRlm": false,
+   "injuryExcluded": false,
+   "sharpSide": "CLE",
+   "result": "loss"
   },
   "NFL|BAL @ PIT": {
+   "final": true,
    "sport": "NFL",
    "matchup": "BAL @ PIT",
    "sideA": "BAL",
    "sideB": "PIT",
-   "lines": {
-    "SBD": {
-     "value": 2.5,
-     "open": 0.5
-    },
-    "CBS": {
-     "value": 2.5,
-     "open": 2.5
-    }
-   },
    "kickoffTs": 1797789600000,
+   "score": {
+    "a": 13,
+    "b": 13
+   },
+   "openAvg": -1,
+   "closeAvg": 2.5,
    "publicPctA": 47.1,
-   "injuryExcluded": false
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "injuryExcluded": false,
+   "sharpSide": "PIT",
+   "result": "loss"
   },
   "NFL|NO @ TB": {
+   "final": true,
    "sport": "NFL",
    "matchup": "NO @ TB",
    "sideA": "NO",
    "sideB": "TB",
-   "lines": {
-    "SBD": {
-     "value": 6.5,
-     "open": 5
-    },
-    "CBS": {
-     "value": 6.5,
-     "open": 6
-    }
-   },
    "kickoffTs": 1797789600000,
+   "score": {
+    "a": 32,
+    "b": 20
+   },
+   "openAvg": 4.25,
+   "closeAvg": 6.5,
    "publicPctA": 39.1,
-   "injuryExcluded": false
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "injuryExcluded": false,
+   "sharpSide": "TB",
+   "result": "loss"
   },
   "NFL|IND @ TEN": {
+   "final": true,
    "sport": "NFL",
    "matchup": "IND @ TEN",
    "sideA": "IND",
    "sideB": "TEN",
-   "lines": {
-    "SBD": {
-     "value": 2.5,
-     "open": 0.5
-    },
-    "CBS": {
-     "value": 2.5,
-     "open": 2.5
-    }
-   },
    "kickoffTs": 1797789600000,
+   "score": {
+    "a": 14,
+    "b": 20
+   },
+   "openAvg": -0.5,
+   "closeAvg": 2.5,
    "publicPctA": 53.9,
-   "injuryExcluded": true
+   "movementSide": "B",
+   "publicMajority": "A",
+   "isRlm": true,
+   "injuryExcluded": false,
+   "sharpSide": "TEN",
+   "result": "win"
   },
   "NFL|ATL @ WAS": {
+   "final": true,
    "sport": "NFL",
    "matchup": "ATL @ WAS",
    "sideA": "ATL",
    "sideB": "WAS",
-   "lines": {
-    "SBD": {
-     "value": 5.5,
-     "open": 5
-    },
-    "CBS": {
-     "value": 5.5,
-     "open": 5.5
-    }
-   },
    "kickoffTs": 1797789600000,
+   "score": {
+    "a": 22,
+    "b": 21
+   },
+   "openAvg": 4.25,
+   "closeAvg": 5.5,
    "publicPctA": 32.1,
-   "injuryExcluded": true
+   "movementSide": "B",
+   "publicMajority": "B",
+   "isRlm": false,
+   "injuryExcluded": true,
+   "sharpSide": "WAS",
+   "result": "loss"
   },
   "NFL|NYJ @ ARI": {
    "sport": "NFL",
@@ -33437,7 +33453,7 @@
     }
    },
    "kickoffTs": 1797800700000,
-   "publicPctA": 52.9,
+   "publicPctA": 53.8,
    "injuryExcluded": false
   },
   "NFL|DAL @ LAR": {
@@ -33451,13 +33467,13 @@
      "open": 6
     },
     "CBS": {
-     "value": 4,
+     "value": 3.5,
      "open": 6.5
     }
    },
    "kickoffTs": 1797801900000,
-   "publicPctA": 52.6,
-   "injuryExcluded": true
+   "publicPctA": 52.9,
+   "injuryExcluded": false
   },
   "NFL|DEN @ LV": {
    "sport": "NFL",
@@ -33475,8 +33491,8 @@
     }
    },
    "kickoffTs": 1797801900000,
-   "publicPctA": 72.9,
-   "injuryExcluded": true
+   "publicPctA": 71.4,
+   "injuryExcluded": false
   },
   "NFL|DET @ MIN": {
    "sport": "NFL",
@@ -33489,12 +33505,12 @@
      "open": 0.5
     },
     "CBS": {
-     "value": 3.5,
+     "value": 4,
      "open": 2.5
     }
    },
    "kickoffTs": 1797816000000,
-   "publicPctA": 78.8,
+   "publicPctA": 77.5,
    "injuryExcluded": false
   },
   "NFL|NE @ KC": {
@@ -33513,7 +33529,7 @@
     }
    },
    "kickoffTs": 1797902100000,
-   "publicPctA": 48.7,
+   "publicPctA": 47.4,
    "injuryExcluded": false
   },
   "CFB|SFA @ MTST": {
@@ -33539,13 +33555,13 @@
    "sideB": "M-OH",
    "lines": {
     "SBD": {
-     "value": -3,
+     "value": -2.5,
      "open": 2.5
     }
    },
    "conferences": [],
    "kickoffTs": 1797964200000,
-   "publicPctA": 28.7,
+   "publicPctA": 29.3,
    "injuryExcluded": false
   },
   "CFB|TOL @ GASO": {
@@ -33561,7 +33577,7 @@
    },
    "conferences": [],
    "kickoffTs": 1797976800000,
-   "publicPctA": 71,
+   "publicPctA": 70.6,
    "injuryExcluded": false
   },
   "CFB|ASU @ WASH": {
@@ -33581,7 +33597,7 @@
    ],
    "ranked": true,
    "kickoffTs": 1797989400000,
-   "publicPctA": 29.9,
+   "publicPctA": 29.7,
    "injuryExcluded": false
   },
   "CFB|LOU @ JVST": {
@@ -33613,7 +33629,7 @@
    },
    "conferences": [],
    "kickoffTs": 1798065000000,
-   "publicPctA": 80.7,
+   "publicPctA": 80.5,
    "injuryExcluded": false
   },
   "CFB|STAN @ ORST": {
@@ -33664,7 +33680,7 @@
    },
    "conferences": [],
    "kickoffTs": 1798140600000,
-   "publicPctA": 40.2,
+   "publicPctA": 40.7,
    "injuryExcluded": false
   },
   "CFB|SDSU @ UNLV": {
@@ -33680,7 +33696,7 @@
    },
    "conferences": [],
    "kickoffTs": 1798156800000,
-   "publicPctA": 48.7,
+   "publicPctA": 48.3,
    "injuryExcluded": false
   },
   "CFB|UVA @ NW": {
@@ -33699,7 +33715,7 @@
     "Big Ten"
    ],
    "kickoffTs": 1798304400000,
-   "publicPctA": 44.6,
+   "publicPctA": 43.9,
    "injuryExcluded": false
   },
   "CFB|JMU @ PITT": {
@@ -33717,7 +33733,7 @@
     "ACC"
    ],
    "kickoffTs": 1798311600000,
-   "publicPctA": 37.5,
+   "publicPctA": 36.9,
    "injuryExcluded": false
   },
   "CFB|ILL @ UNC": {
@@ -33736,7 +33752,7 @@
     "ACC"
    ],
    "kickoffTs": 1798317000000,
-   "publicPctA": 56.6,
+   "publicPctA": 56.4,
    "injuryExcluded": false
   },
   "CFB|MRSH @ CMU": {
@@ -33771,7 +33787,7 @@
     "Big 12"
    ],
    "kickoffTs": 1798331400000,
-   "publicPctA": 57.7,
+   "publicPctA": 55.9,
    "injuryExcluded": false
   },
   "CFB|ARMY @ VT": {
@@ -33789,7 +33805,7 @@
     "ACC"
    ],
    "kickoffTs": 1798484400000,
-   "publicPctA": 40.2,
+   "publicPctA": 39.6,
    "injuryExcluded": false
   },
   "CFB|DUKE @ ARIZ": {
@@ -33809,7 +33825,232 @@
    ],
    "ranked": true,
    "kickoffTs": 1798495200000,
-   "publicPctA": 38.9,
+   "publicPctA": 38.7,
+   "injuryExcluded": false
+  },
+  "NFL|HOU @ PHI": {
+   "sport": "NFL",
+   "matchup": "HOU @ PHI",
+   "sideA": "HOU",
+   "sideB": "PHI",
+   "lines": {
+    "SBD": {
+     "value": -8.5,
+     "open": 2.5
+    }
+   },
+   "kickoffTs": 1798161300000,
+   "publicPctA": 69,
+   "injuryExcluded": false
+  },
+  "NFL|GB @ CHI": {
+   "sport": "NFL",
+   "matchup": "GB @ CHI",
+   "sideA": "GB",
+   "sideB": "CHI",
+   "lines": {
+    "SBD": {
+     "value": 4.5,
+     "open": 1.5
+    }
+   },
+   "kickoffTs": 1798221600000,
+   "publicPctA": 0,
+   "injuryExcluded": false
+  },
+  "NFL|BUF @ DEN": {
+   "sport": "NFL",
+   "matchup": "BUF @ DEN",
+   "sideA": "BUF",
+   "sideB": "DEN",
+   "lines": {
+    "SBD": {
+     "value": -3,
+     "open": -1.5
+    }
+   },
+   "kickoffTs": 1798234200000,
+   "publicPctA": 62.8,
+   "injuryExcluded": false
+  },
+  "NFL|LAR @ SEA": {
+   "sport": "NFL",
+   "matchup": "LAR @ SEA",
+   "sideA": "LAR",
+   "sideB": "SEA",
+   "lines": {
+    "SBD": {
+     "value": 5,
+     "open": 1.5
+    }
+   },
+   "kickoffTs": 1798247700000,
+   "publicPctA": 0,
+   "injuryExcluded": false
+  },
+  "NFL|CIN @ IND": {
+   "sport": "NFL",
+   "matchup": "CIN @ IND",
+   "sideA": "CIN",
+   "sideB": "IND",
+   "lines": {
+    "SBD": {
+     "value": -7.5,
+     "open": -8
+    }
+   },
+   "kickoffTs": 1798320600000,
+   "publicPctA": 83.1,
+   "injuryExcluded": false
+  },
+  "NFL|WAS @ MIN": {
+   "sport": "NFL",
+   "matchup": "WAS @ MIN",
+   "sideA": "WAS",
+   "sideB": "MIN",
+   "lines": {
+    "SBD": {
+     "value": 6.5,
+     "open": 6
+    }
+   },
+   "kickoffTs": 1798333200000,
+   "publicPctA": 0,
+   "injuryExcluded": false
+  },
+  "NFL|CLE @ BAL": {
+   "sport": "NFL",
+   "matchup": "CLE @ BAL",
+   "sideA": "CLE",
+   "sideB": "BAL",
+   "lines": {
+    "SBD": {
+     "value": 1.5,
+     "open": 6
+    }
+   },
+   "kickoffTs": 1798394400000,
+   "publicPctA": 85.7,
+   "injuryExcluded": false
+  },
+  "NFL|LAC @ MIA": {
+   "sport": "NFL",
+   "matchup": "LAC @ MIA",
+   "sideA": "LAC",
+   "sideB": "MIA",
+   "lines": {
+    "SBD": {
+     "value": -3.5,
+     "open": -5
+    }
+   },
+   "kickoffTs": 1798394400000,
+   "publicPctA": 0,
+   "injuryExcluded": false
+  },
+  "NFL|ARI @ NO": {
+   "sport": "NFL",
+   "matchup": "ARI @ NO",
+   "sideA": "ARI",
+   "sideB": "NO",
+   "lines": {
+    "SBD": {
+     "value": 3.5,
+     "open": 4.5
+    }
+   },
+   "kickoffTs": 1798394400000,
+   "publicPctA": 0,
+   "injuryExcluded": false
+  },
+  "NFL|NE @ NYJ": {
+   "sport": "NFL",
+   "matchup": "NE @ NYJ",
+   "sideA": "NE",
+   "sideB": "NYJ",
+   "lines": {
+    "SBD": {
+     "value": 2.5,
+     "open": -2
+    }
+   },
+   "kickoffTs": 1798394400000,
+   "publicPctA": 0,
+   "injuryExcluded": false
+  },
+  "NFL|TB @ ATL": {
+   "sport": "NFL",
+   "matchup": "TB @ ATL",
+   "sideA": "TB",
+   "sideB": "ATL",
+   "lines": {
+    "SBD": {
+     "value": -3.5,
+     "open": -3.5
+    }
+   },
+   "kickoffTs": 1798394400000,
+   "publicPctA": 0,
+   "injuryExcluded": false
+  },
+  "NFL|CAR @ PIT": {
+   "sport": "NFL",
+   "matchup": "CAR @ PIT",
+   "sideA": "CAR",
+   "sideB": "PIT",
+   "lines": {
+    "SBD": {
+     "value": 0.5,
+     "open": 2.5
+    }
+   },
+   "kickoffTs": 1798394400000,
+   "publicPctA": 0,
+   "injuryExcluded": false
+  },
+  "NFL|TEN @ LV": {
+   "sport": "NFL",
+   "matchup": "TEN @ LV",
+   "sideA": "TEN",
+   "sideB": "LV",
+   "lines": {
+    "SBD": {
+     "value": 2.5,
+     "open": 2
+    }
+   },
+   "kickoffTs": 1798405500000,
+   "publicPctA": 0,
+   "injuryExcluded": false
+  },
+  "NFL|SF @ KC": {
+   "sport": "NFL",
+   "matchup": "SF @ KC",
+   "sideA": "SF",
+   "sideB": "KC",
+   "lines": {
+    "SBD": {
+     "value": -2.5,
+     "open": 0.5
+    }
+   },
+   "kickoffTs": 1798406700000,
+   "publicPctA": 72.5,
+   "injuryExcluded": false
+  },
+  "NFL|JAC @ DAL": {
+   "sport": "NFL",
+   "matchup": "JAC @ DAL",
+   "sideA": "JAC",
+   "sideB": "DAL",
+   "lines": {
+    "SBD": {
+     "value": -3.5,
+     "open": 0
+    }
+   },
+   "kickoffTs": 1798420800000,
+   "publicPctA": 0,
    "injuryExcluded": false
   }
  }
