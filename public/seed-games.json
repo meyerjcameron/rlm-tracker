@@ -20,11 +20,18 @@
     ],
     "kickoff": "Sat, Dec 19, 2026 · 4:00 PM CT",
     "kickoffTs": 1797717600000,
-    "public": 87.5,
+    "public": 85.6,
     "injuriesA": [
       {
         "name": "S. Darnold",
         "position": "QB",
+        "status": "Out"
+      }
+    ],
+    "injuriesB": [
+      {
+        "name": "S. Barkley",
+        "position": "RB",
         "status": "Out"
       }
     ]
@@ -50,7 +57,7 @@
     ],
     "kickoff": "Sat, Dec 19, 2026 · 7:20 PM CT",
     "kickoffTs": 1797729600000,
-    "public": 68.2,
+    "public": 67.5,
     "injuriesA": [
       {
         "name": "C. Lewis",
@@ -90,7 +97,7 @@
     ],
     "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
     "kickoffTs": 1797789600000,
-    "public": 63.4,
+    "public": 64.2,
     "injuriesB": [
       {
         "name": "P. Jones II",
@@ -125,13 +132,8 @@
     ],
     "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
     "kickoffTs": 1797789600000,
-    "public": 13.6,
+    "public": 14,
     "injuriesB": [
-      {
-        "name": "K. Brooks",
-        "position": "DT",
-        "status": "Out"
-      },
       {
         "name": "B. Cisse",
         "position": "CB",
@@ -160,7 +162,7 @@
     ],
     "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
     "kickoffTs": 1797789600000,
-    "public": 71.6,
+    "public": 70.2,
     "injuriesA": [
       {
         "name": "T. Lawrence",
@@ -197,7 +199,7 @@
     ],
     "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
     "kickoffTs": 1797789600000,
-    "public": 75.4,
+    "public": 75.3,
     "injuriesA": [
       {
         "name": "Q. Judkins",
@@ -269,7 +271,7 @@
     ],
     "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
     "kickoffTs": 1797789600000,
-    "public": 39.7,
+    "public": 39.9,
     "injuriesA": [
       {
         "name": "M. Emerson Jr",
@@ -289,13 +291,13 @@
     ],
     "injuriesB": [
       {
-        "name": "B. Irving",
-        "position": "RB",
+        "name": "A. Winfield Jr.",
+        "position": "SAF",
         "status": "Out"
       },
       {
-        "name": "A. Winfield Jr.",
-        "position": "SAF",
+        "name": "B. Irving",
+        "position": "RB",
         "status": "Out"
       }
     ]
@@ -358,7 +360,7 @@
     ],
     "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
     "kickoffTs": 1797789600000,
-    "public": 26.8,
+    "public": 27.2,
     "injuriesB": [
       {
         "name": "C. Omenihu",
@@ -388,7 +390,7 @@
     ],
     "kickoff": "Sun, Dec 20, 2026 · 3:05 PM CT",
     "kickoffTs": 1797800700000,
-    "public": 52.2,
+    "public": 52,
     "injuriesB": [
       {
         "name": "M. Wilson",
@@ -418,7 +420,7 @@
     ],
     "kickoff": "Sun, Dec 20, 2026 · 3:25 PM CT",
     "kickoffTs": 1797801900000,
-    "public": 73.3,
+    "public": 73.6,
     "injuriesA": [
       {
         "name": "J. Cooper",
@@ -448,16 +450,16 @@
     ],
     "kickoff": "Sun, Dec 20, 2026 · 3:25 PM CT",
     "kickoffTs": 1797801900000,
-    "public": 52.5,
+    "public": 52.7,
     "injuriesB": [
-      {
-        "name": "J. Wallace",
-        "position": "CB",
-        "status": "Out"
-      },
       {
         "name": "O. Speights",
         "position": "LB",
+        "status": "Out"
+      },
+      {
+        "name": "J. Wallace",
+        "position": "CB",
         "status": "Out"
       }
     ]
@@ -483,7 +485,7 @@
     ],
     "kickoff": "Sun, Dec 20, 2026 · 7:20 PM CT",
     "kickoffTs": 1797816000000,
-    "public": 78.7
+    "public": 78.6
   },
   {
     "matchup": "NE @ KC",
@@ -506,7 +508,7 @@
     ],
     "kickoff": "Mon, Dec 21, 2026 · 7:15 PM CT",
     "kickoffTs": 1797902100000,
-    "public": 58.9,
+    "public": 57.6,
     "injuriesB": [
       {
         "name": "B. VanSumeren",
@@ -534,23 +536,6 @@
       "a": 31,
       "b": 21
     }
-  },
-  {
-    "matchup": "BOISE @ TEXAS",
-    "sport": "CFB",
-    "sideA": "BOISE",
-    "sideB": "TEXAS",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 19.5,
-        "open": 20.5,
-        "openTimestamp": 1797130751000
-      }
-    ],
-    "kickoff": "Sat, Dec 19, 2026 · 2:30 PM CT",
-    "kickoffTs": 1797712200000,
-    "conferences": []
   },
   {
     "matchup": "TXTECH @ MIAMI",
@@ -601,6 +586,27 @@
     ],
     "kickoff": "Mon, Dec 21, 2026 · 1:30 PM CT",
     "kickoffTs": 1797881400000,
+    "conferences": []
+  },
+  {
+    "matchup": "BOISE @ TEXAS",
+    "sport": "CFB",
+    "sideA": "BOISE",
+    "sideB": "TEXAS",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 19.5,
+        "open": 20.5,
+        "openTimestamp": 1797130751000
+      }
+    ],
+    "kickoff": "Sat, Dec 19, 2026 · 2:30 PM CT",
+    "kickoffTs": 1797712200000,
+    "score": {
+      "a": 18,
+      "b": 44
+    },
     "conferences": []
   },
   {
@@ -773,7 +779,7 @@
     ],
     "kickoff": "Tue, Dec 22, 2026 · 12:30 PM CT",
     "kickoffTs": 1797964200000,
-    "public": 26.9,
+    "public": 27.1,
     "conferences": []
   },
   {
@@ -791,7 +797,7 @@
     ],
     "kickoff": "Tue, Dec 22, 2026 · 4:00 PM CT",
     "kickoffTs": 1797976800000,
-    "public": 73.3,
+    "public": 72.8,
     "conferences": []
   },
   {
@@ -809,7 +815,7 @@
     ],
     "kickoff": "Tue, Dec 22, 2026 · 7:30 PM CT",
     "kickoffTs": 1797989400000,
-    "public": 30.3,
+    "public": 29.7,
     "conferences": [
       "Big 12",
       "Big Ten"
@@ -832,7 +838,7 @@
     ],
     "kickoff": "Wed, Dec 23, 2026 · 1:00 PM CT",
     "kickoffTs": 1798052400000,
-    "public": 44.7,
+    "public": 44.5,
     "conferences": []
   },
   {
@@ -850,7 +856,7 @@
     ],
     "kickoff": "Wed, Dec 23, 2026 · 4:30 PM CT",
     "kickoffTs": 1798065000000,
-    "public": 81.6,
+    "public": 81.7,
     "conferences": []
   },
   {
@@ -868,7 +874,7 @@
     ],
     "kickoff": "Wed, Dec 23, 2026 · 6:30 PM CT",
     "kickoffTs": 1798072200000,
-    "public": 28.3,
+    "public": 28,
     "conferences": [
       "ACC"
     ]
@@ -888,7 +894,7 @@
     ],
     "kickoff": "Wed, Dec 23, 2026 · 8:00 PM CT",
     "kickoffTs": 1798077600000,
-    "public": 46.5,
+    "public": 45.9,
     "conferences": [],
     "rankB": 25,
     "ranked": true
@@ -901,14 +907,14 @@
     "lines": [
       {
         "book": "SBD",
-        "value": -2.5,
+        "value": -2,
         "open": -3,
         "openTimestamp": 1797669092000
       }
     ],
     "kickoff": "Thu, Dec 24, 2026 · 1:30 PM CT",
     "kickoffTs": 1798140600000,
-    "public": 41.9,
+    "public": 41.7,
     "conferences": []
   },
   {
@@ -926,7 +932,7 @@
     ],
     "kickoff": "Thu, Dec 24, 2026 · 6:00 PM CT",
     "kickoffTs": 1798156800000,
-    "public": 47.2,
+    "public": 46.9,
     "conferences": []
   },
   {
@@ -944,7 +950,7 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 11:00 AM CT",
     "kickoffTs": 1798304400000,
-    "public": 45.9,
+    "public": 45.1,
     "conferences": [
       "ACC",
       "Big Ten"
@@ -965,7 +971,7 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 1:00 PM CT",
     "kickoffTs": 1798311600000,
-    "public": 36.8,
+    "public": 37.8,
     "conferences": [
       "ACC"
     ]
@@ -985,7 +991,7 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 2:30 PM CT",
     "kickoffTs": 1798317000000,
-    "public": 58.3,
+    "public": 56.8,
     "conferences": [
       "Big Ten",
       "ACC"
@@ -1024,7 +1030,7 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 6:30 PM CT",
     "kickoffTs": 1798331400000,
-    "public": 57.9,
+    "public": 58,
     "conferences": [
       "Big Ten",
       "Big 12"
@@ -1045,7 +1051,7 @@
     ],
     "kickoff": "Mon, Dec 28, 2026 · 1:00 PM CT",
     "kickoffTs": 1798484400000,
-    "public": 40,
+    "public": 38.5,
     "conferences": [
       "ACC"
     ]
@@ -1058,14 +1064,14 @@
     "lines": [
       {
         "book": "SBD",
-        "value": 5.5,
+        "value": 5,
         "open": 6,
         "openTimestamp": 1797669092000
       }
     ],
     "kickoff": "Mon, Dec 28, 2026 · 4:00 PM CT",
     "kickoffTs": 1798495200000,
-    "public": 39.6,
+    "public": 38.2,
     "conferences": [
       "ACC",
       "Big 12"
