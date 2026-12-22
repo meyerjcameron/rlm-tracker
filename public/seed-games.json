@@ -1,322 +1,50 @@
 [
   {
-    "matchup": "NE @ KC",
+    "matchup": "HOU @ PHI",
     "sport": "NFL",
-    "sideA": "NE",
-    "sideB": "KC",
+    "sideA": "HOU",
+    "sideB": "PHI",
     "lines": [
       {
         "book": "CBS",
-        "value": 10.5,
-        "open": 10.5,
-        "openTimestamp": 1797260881000
+        "value": -7,
+        "open": -6.5,
+        "openTimestamp": 1797809974000
       },
       {
         "book": "SBD",
-        "value": 10.5,
-        "open": 7,
-        "openTimestamp": 1797260881000
-      }
-    ],
-    "kickoff": "Mon, Dec 21, 2026 · 7:15 PM CT",
-    "kickoffTs": 1797902100000,
-    "public": 41.6,
-    "injuriesB": [
-      {
-        "name": "B. VanSumeren",
-        "position": "RB",
-        "status": "IR"
-      }
-    ]
-  },
-  {
-    "matchup": "DET @ MIN",
-    "sport": "NFL",
-    "sideA": "DET",
-    "sideB": "MIN",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 4,
+        "value": -7,
         "open": 2.5,
-        "openTimestamp": 1797231821000
+        "openTimestamp": 1797809974000
       }
     ],
-    "kickoff": "Sun, Dec 20, 2026 · 7:20 PM CT",
-    "kickoffTs": 1797816000000,
-    "score": {
-      "a": 27,
-      "b": 24
-    }
+    "kickoff": "Thu, Dec 24, 2026 · 7:15 PM CT",
+    "kickoffTs": 1798161300000,
+    "public": 49.9
   },
   {
-    "matchup": "DEN @ LV",
+    "matchup": "GB @ CHI",
     "sport": "NFL",
-    "sideA": "DEN",
-    "sideB": "LV",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": -6.5,
-        "open": -7,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 3:25 PM CT",
-    "kickoffTs": 1797801900000,
-    "score": {
-      "a": 31,
-      "b": 30
-    }
-  },
-  {
-    "matchup": "DAL @ LAR",
-    "sport": "NFL",
-    "sideA": "DAL",
-    "sideB": "LAR",
+    "sideA": "GB",
+    "sideB": "CHI",
     "lines": [
       {
         "book": "CBS",
         "value": 3.5,
-        "open": 6.5,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 3:25 PM CT",
-    "kickoffTs": 1797801900000,
-    "score": {
-      "a": 23,
-      "b": 30
-    }
-  },
-  {
-    "matchup": "NYJ @ ARI",
-    "sport": "NFL",
-    "sideA": "NYJ",
-    "sideB": "ARI",
-    "lines": [
+        "open": 4.5,
+        "openTimestamp": 1797809974000
+      },
       {
-        "book": "CBS",
-        "value": -4.5,
-        "open": -3,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 3:05 PM CT",
-    "kickoffTs": 1797800700000,
-    "score": {
-      "a": 35,
-      "b": 14
-    },
-    "injuriesB": [
-      {
-        "name": "M. Wilson",
-        "position": "WR",
-        "status": "IR"
-      }
-    ]
-  },
-  {
-    "matchup": "CIN @ CAR",
-    "sport": "NFL",
-    "sideA": "CIN",
-    "sideB": "CAR",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": -3.5,
-        "open": -3.5,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
-    "kickoffTs": 1797789600000,
-    "score": {
-      "a": 20,
-      "b": 45
-    }
-  },
-  {
-    "matchup": "MIA @ GB",
-    "sport": "NFL",
-    "sideA": "MIA",
-    "sideB": "GB",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 14,
-        "open": 14.5,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
-    "kickoffTs": 1797789600000,
-    "score": {
-      "a": 7,
-      "b": 28
-    }
-  },
-  {
-    "matchup": "JAC @ HOU",
-    "sport": "NFL",
-    "sideA": "JAC",
-    "sideB": "HOU",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 4.5,
-        "open": -1.5,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
-    "kickoffTs": 1797789600000,
-    "score": {
-      "a": 16,
-      "b": 10
-    }
-  },
-  {
-    "matchup": "CLE @ NYG",
-    "sport": "NFL",
-    "sideA": "CLE",
-    "sideB": "NYG",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 2.5,
-        "open": 3,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
-    "kickoffTs": 1797789600000,
-    "score": {
-      "a": 13,
-      "b": 21
-    },
-    "injuriesA": [
-      {
-        "name": "M. Burton",
-        "position": "FB",
-        "status": "IR"
-      }
-    ]
-  },
-  {
-    "matchup": "BAL @ PIT",
-    "sport": "NFL",
-    "sideA": "BAL",
-    "sideB": "PIT",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 2.5,
-        "open": 2.5,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
-    "kickoffTs": 1797789600000,
-    "score": {
-      "a": 13,
-      "b": 13
-    }
-  },
-  {
-    "matchup": "NO @ TB",
-    "sport": "NFL",
-    "sideA": "NO",
-    "sideB": "TB",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 6.5,
-        "open": 6,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
-    "kickoffTs": 1797789600000,
-    "score": {
-      "a": 32,
-      "b": 20
-    },
-    "injuriesA": [
-      {
-        "name": "T. Shough",
-        "position": "QB",
-        "status": "Out"
-      }
-    ]
-  },
-  {
-    "matchup": "IND @ TEN",
-    "sport": "NFL",
-    "sideA": "IND",
-    "sideB": "TEN",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 2.5,
-        "open": 2.5,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
-    "kickoffTs": 1797789600000,
-    "score": {
-      "a": 14,
-      "b": 20
-    },
-    "injuriesB": [
-      {
-        "name": "J. Williams",
-        "position": "LB",
-        "status": "IR"
-      }
-    ]
-  },
-  {
-    "matchup": "ATL @ WAS",
-    "sport": "NFL",
-    "sideA": "ATL",
-    "sideB": "WAS",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 5.5,
-        "open": 5.5,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
-    "kickoffTs": 1797789600000,
-    "score": {
-      "a": 22,
-      "b": 21
-    }
-  },
-  {
-    "matchup": "CHI @ BUF",
-    "sport": "NFL",
-    "sideA": "CHI",
-    "sideB": "BUF",
-    "lines": [
-      {
-        "book": "CBS",
+        "book": "SBD",
         "value": 3.5,
         "open": 1.5,
-        "openTimestamp": 1797231821000
+        "openTimestamp": 1797809974000
       }
     ],
-    "kickoff": "Sat, Dec 19, 2026 · 7:20 PM CT",
-    "kickoffTs": 1797729600000,
-    "score": {
-      "a": 28,
-      "b": 34
-    },
-    "injuriesA": [
+    "kickoff": "Fri, Dec 25, 2026 · 12:00 PM CT",
+    "kickoffTs": 1798221600000,
+    "public": 47.2,
+    "injuriesB": [
       {
         "name": "N. Sewell",
         "position": "LB",
@@ -325,25 +53,51 @@
     ]
   },
   {
-    "matchup": "SEA @ PHI",
+    "matchup": "BUF @ DEN",
     "sport": "NFL",
-    "sideA": "SEA",
-    "sideB": "PHI",
+    "sideA": "BUF",
+    "sideB": "DEN",
     "lines": [
       {
         "book": "CBS",
-        "value": -11.5,
-        "open": -7.5,
-        "openTimestamp": 1797231821000
+        "value": -3,
+        "open": -2.5,
+        "openTimestamp": 1797809974000
+      },
+      {
+        "book": "SBD",
+        "value": -3,
+        "open": -1.5,
+        "openTimestamp": 1797809974000
       }
     ],
-    "kickoff": "Sat, Dec 19, 2026 · 4:00 PM CT",
-    "kickoffTs": 1797717600000,
-    "score": {
-      "a": 25,
-      "b": 17
-    },
-    "injuriesA": [
+    "kickoff": "Fri, Dec 25, 2026 · 3:30 PM CT",
+    "kickoffTs": 1798234200000,
+    "public": 61.3
+  },
+  {
+    "matchup": "LAR @ SEA",
+    "sport": "NFL",
+    "sideA": "LAR",
+    "sideB": "SEA",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 3.5,
+        "open": 5.5,
+        "openTimestamp": 1797809974000
+      },
+      {
+        "book": "SBD",
+        "value": 3.5,
+        "open": 1.5,
+        "openTimestamp": 1797809974000
+      }
+    ],
+    "kickoff": "Fri, Dec 25, 2026 · 7:15 PM CT",
+    "kickoffTs": 1798247700000,
+    "public": 49.3,
+    "injuriesB": [
       {
         "name": "T. Okada",
         "position": "SAF",
@@ -357,99 +111,17 @@
     ]
   },
   {
-    "matchup": "SF @ LAC",
-    "sport": "NFL",
-    "sideA": "SF",
-    "sideB": "LAC",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": -9.5,
-        "open": -13.5,
-        "openTimestamp": 1797231821000
-      }
-    ],
-    "kickoff": "Thu, Dec 17, 2026 · 7:15 PM CT",
-    "kickoffTs": 1797556500000,
-    "score": {
-      "a": 31,
-      "b": 21
-    }
-  },
-  {
-    "matchup": "HOU @ PHI",
-    "sport": "NFL",
-    "sideA": "HOU",
-    "sideB": "PHI",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": -7,
-        "open": 2.5,
-        "openTimestamp": 1797809974000
-      }
-    ],
-    "kickoff": "Thu, Dec 24, 2026 · 7:15 PM CT",
-    "kickoffTs": 1798161300000,
-    "public": 47.9
-  },
-  {
-    "matchup": "GB @ CHI",
-    "sport": "NFL",
-    "sideA": "GB",
-    "sideB": "CHI",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 3.5,
-        "open": 1.5,
-        "openTimestamp": 1797809974000
-      }
-    ],
-    "kickoff": "Fri, Dec 25, 2026 · 12:00 PM CT",
-    "kickoffTs": 1798221600000,
-    "public": 47.7
-  },
-  {
-    "matchup": "BUF @ DEN",
-    "sport": "NFL",
-    "sideA": "BUF",
-    "sideB": "DEN",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": -3,
-        "open": -1.5,
-        "openTimestamp": 1797809974000
-      }
-    ],
-    "kickoff": "Fri, Dec 25, 2026 · 3:30 PM CT",
-    "kickoffTs": 1798234200000,
-    "public": 60.2
-  },
-  {
-    "matchup": "LAR @ SEA",
-    "sport": "NFL",
-    "sideA": "LAR",
-    "sideB": "SEA",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 3.5,
-        "open": 1.5,
-        "openTimestamp": 1797809974000
-      }
-    ],
-    "kickoff": "Fri, Dec 25, 2026 · 7:15 PM CT",
-    "kickoffTs": 1798247700000,
-    "public": 48.5
-  },
-  {
     "matchup": "CIN @ IND",
     "sport": "NFL",
     "sideA": "CIN",
     "sideB": "IND",
     "lines": [
+      {
+        "book": "CBS",
+        "value": -7,
+        "open": -7.5,
+        "openTimestamp": 1797809974000
+      },
       {
         "book": "SBD",
         "value": -7,
@@ -459,7 +131,7 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 3:30 PM CT",
     "kickoffTs": 1798320600000,
-    "public": 73.6
+    "public": 75.1
   },
   {
     "matchup": "WAS @ MIN",
@@ -468,83 +140,21 @@
     "sideB": "MIN",
     "lines": [
       {
+        "book": "CBS",
+        "value": 7,
+        "open": 6.5,
+        "openTimestamp": 1797809974000
+      },
+      {
         "book": "SBD",
-        "value": 6.5,
+        "value": 7,
         "open": 6,
         "openTimestamp": 1797809974000
       }
     ],
     "kickoff": "Sat, Dec 26, 2026 · 7:00 PM CT",
     "kickoffTs": 1798333200000,
-    "public": 32.9
-  },
-  {
-    "matchup": "CLE @ BAL",
-    "sport": "NFL",
-    "sideA": "CLE",
-    "sideB": "BAL",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 2.5,
-        "open": 5,
-        "openTimestamp": 1797809974000
-      }
-    ],
-    "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
-    "kickoffTs": 1798394400000,
-    "public": 82.3
-  },
-  {
-    "matchup": "LAC @ MIA",
-    "sport": "NFL",
-    "sideA": "LAC",
-    "sideB": "MIA",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": -4.5,
-        "open": -5,
-        "openTimestamp": 1797809974000
-      }
-    ],
-    "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
-    "kickoffTs": 1798394400000,
-    "public": 60.4
-  },
-  {
-    "matchup": "ARI @ NO",
-    "sport": "NFL",
-    "sideA": "ARI",
-    "sideB": "NO",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 6,
-        "open": 4,
-        "openTimestamp": 1797809974000
-      }
-    ],
-    "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
-    "kickoffTs": 1798394400000,
-    "public": 0
-  },
-  {
-    "matchup": "NE @ NYJ",
-    "sport": "NFL",
-    "sideA": "NE",
-    "sideB": "NYJ",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 3,
-        "open": -1,
-        "openTimestamp": 1797809974000
-      }
-    ],
-    "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
-    "kickoffTs": 1798394400000,
-    "public": 75.6
+    "public": 29.7
   },
   {
     "matchup": "TB @ ATL",
@@ -552,6 +162,12 @@
     "sideA": "TB",
     "sideB": "ATL",
     "lines": [
+      {
+        "book": "CBS",
+        "value": -3,
+        "open": -3.5,
+        "openTimestamp": 1797809974000
+      },
       {
         "book": "SBD",
         "value": -3,
@@ -561,7 +177,7 @@
     ],
     "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
     "kickoffTs": 1798394400000,
-    "public": 48.8
+    "public": 47
   },
   {
     "matchup": "CAR @ PIT",
@@ -570,15 +186,141 @@
     "sideB": "PIT",
     "lines": [
       {
+        "book": "CBS",
+        "value": -3,
+        "open": 2.5,
+        "openTimestamp": 1797809974000
+      },
+      {
         "book": "SBD",
-        "value": -2,
+        "value": -3,
         "open": 1.5,
         "openTimestamp": 1797809974000
       }
     ],
     "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
     "kickoffTs": 1798394400000,
-    "public": 67.9
+    "public": 69.4,
+    "injuriesB": [
+      {
+        "name": "M. Rudolph",
+        "position": "QB",
+        "status": "Out"
+      }
+    ]
+  },
+  {
+    "matchup": "CLE @ BAL",
+    "sport": "NFL",
+    "sideA": "CLE",
+    "sideB": "BAL",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 3,
+        "open": 1.5,
+        "openTimestamp": 1797809974000
+      },
+      {
+        "book": "SBD",
+        "value": 2.5,
+        "open": 5,
+        "openTimestamp": 1797809974000
+      }
+    ],
+    "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
+    "kickoffTs": 1798394400000,
+    "public": 83.5,
+    "injuriesA": [
+      {
+        "name": "M. Burton",
+        "position": "FB",
+        "status": "IR"
+      }
+    ]
+  },
+  {
+    "matchup": "LAC @ MIA",
+    "sport": "NFL",
+    "sideA": "LAC",
+    "sideB": "MIA",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": -4,
+        "open": -3.5,
+        "openTimestamp": 1797809974000
+      },
+      {
+        "book": "SBD",
+        "value": -4.5,
+        "open": -5,
+        "openTimestamp": 1797809974000
+      }
+    ],
+    "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
+    "kickoffTs": 1798394400000,
+    "public": 60.5
+  },
+  {
+    "matchup": "ARI @ NO",
+    "sport": "NFL",
+    "sideA": "ARI",
+    "sideB": "NO",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 6,
+        "open": 3.5,
+        "openTimestamp": 1797809974000
+      },
+      {
+        "book": "SBD",
+        "value": 6,
+        "open": 4,
+        "openTimestamp": 1797809974000
+      }
+    ],
+    "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
+    "kickoffTs": 1798394400000,
+    "public": 42.9,
+    "injuriesA": [
+      {
+        "name": "M. Wilson",
+        "position": "WR",
+        "status": "IR"
+      }
+    ],
+    "injuriesB": [
+      {
+        "name": "T. Shough",
+        "position": "QB",
+        "status": "Out"
+      }
+    ]
+  },
+  {
+    "matchup": "NE @ NYJ",
+    "sport": "NFL",
+    "sideA": "NE",
+    "sideB": "NYJ",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 3.5,
+        "open": 2.5,
+        "openTimestamp": 1797809974000
+      },
+      {
+        "book": "SBD",
+        "value": 3,
+        "open": -1,
+        "openTimestamp": 1797809974000
+      }
+    ],
+    "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
+    "kickoffTs": 1798394400000,
+    "public": 76.4
   },
   {
     "matchup": "TEN @ LV",
@@ -586,6 +328,12 @@
     "sideA": "TEN",
     "sideB": "LV",
     "lines": [
+      {
+        "book": "CBS",
+        "value": 3,
+        "open": 2.5,
+        "openTimestamp": 1797809974000
+      },
       {
         "book": "SBD",
         "value": 2.5,
@@ -595,7 +343,14 @@
     ],
     "kickoff": "Sun, Dec 27, 2026 · 3:05 PM CT",
     "kickoffTs": 1798405500000,
-    "public": 47.7
+    "public": 46.5,
+    "injuriesA": [
+      {
+        "name": "J. Williams",
+        "position": "LB",
+        "status": "IR"
+      }
+    ]
   },
   {
     "matchup": "SF @ KC",
@@ -603,6 +358,12 @@
     "sideA": "SF",
     "sideB": "KC",
     "lines": [
+      {
+        "book": "CBS",
+        "value": -2.5,
+        "open": -2.5,
+        "openTimestamp": 1797809974000
+      },
       {
         "book": "SBD",
         "value": -2.5,
@@ -612,7 +373,14 @@
     ],
     "kickoff": "Sun, Dec 27, 2026 · 3:25 PM CT",
     "kickoffTs": 1798406700000,
-    "public": 65
+    "public": 66.3,
+    "injuriesB": [
+      {
+        "name": "B. VanSumeren",
+        "position": "RB",
+        "status": "IR"
+      }
+    ]
   },
   {
     "matchup": "JAC @ DAL",
@@ -620,6 +388,12 @@
     "sideA": "JAC",
     "sideB": "DAL",
     "lines": [
+      {
+        "book": "CBS",
+        "value": -3.5,
+        "open": -3.5,
+        "openTimestamp": 1797809974000
+      },
       {
         "book": "SBD",
         "value": -3.5,
@@ -629,242 +403,305 @@
     ],
     "kickoff": "Sun, Dec 27, 2026 · 7:20 PM CT",
     "kickoffTs": 1798420800000,
-    "public": 55.4
+    "public": 57.3
   },
   {
-    "matchup": "WMICH @ TXSTSM",
-    "sport": "CFB",
-    "sideA": "WMICH",
-    "sideB": "TXSTSM",
+    "matchup": "NYG @ DET",
+    "sport": "NFL",
+    "sideA": "NYG",
+    "sideB": "DET",
     "lines": [
       {
         "book": "CBS",
-        "value": 16.5,
-        "open": 6.5,
-        "openTimestamp": 1797130751000
+        "value": 6.5,
+        "open": 6
+      },
+      {
+        "book": "SBD",
+        "value": 6.5,
+        "open": 6
       }
     ],
-    "kickoff": "Mon, Dec 21, 2026 · 1:30 PM CT",
-    "kickoffTs": 1797881400000,
+    "kickoff": "Mon, Dec 28, 2026 · 7:15 PM CT",
+    "kickoffTs": 1798506900000,
+    "public": 25.5
+  },
+  {
+    "matchup": "NE @ KC",
+    "sport": "NFL",
+    "sideA": "NE",
+    "sideB": "KC",
+    "lines": [
+      {
+        "book": "SBD",
+        "value": 11,
+        "open": 7,
+        "openTimestamp": 1797260881000
+      }
+    ],
+    "kickoff": "Mon, Dec 21, 2026 · 7:15 PM CT",
+    "kickoffTs": 1797902100000,
+    "public": 33.2
+  },
+  {
+    "matchup": "DE @ MIAOH",
+    "sport": "CFB",
+    "sideA": "DE",
+    "sideB": "MIAOH",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": -2,
+        "open": 2.5
+      }
+    ],
     "conferences": []
   },
   {
-    "matchup": "APLST @ MTSU",
+    "matchup": "TOLEDO @ GAS",
     "sport": "CFB",
-    "sideA": "APLST",
-    "sideB": "MTSU",
+    "sideA": "TOLEDO",
+    "sideB": "GAS",
     "lines": [
       {
         "book": "CBS",
-        "value": -7,
-        "open": -3.5,
-        "openTimestamp": 1797130751000
+        "value": 10.5,
+        "open": 7.5
       }
     ],
-    "kickoff": "Mon, Dec 21, 2026 · 10:00 AM CT",
-    "kickoffTs": 1797868800000,
-    "score": {
-      "a": 45,
-      "b": 10
-    },
     "conferences": []
   },
   {
-    "matchup": "TXTECH @ MIAMI",
+    "matchup": "ARIZST @ WASH",
     "sport": "CFB",
-    "sideA": "TXTECH",
-    "sideB": "MIAMI",
+    "sideA": "ARIZST",
+    "sideB": "WASH",
     "lines": [
       {
         "book": "CBS",
-        "value": 8.5,
-        "open": 6.5,
-        "openTimestamp": 1797130751000
+        "value": 9.5,
+        "open": 3.5
       }
     ],
-    "kickoff": "Sat, Dec 19, 2026 · 6:30 PM CT",
-    "kickoffTs": 1797726600000,
-    "score": {
-      "a": 33,
-      "b": 35
-    },
     "conferences": []
   },
   {
-    "matchup": "BOISE @ TEXAS",
+    "matchup": "UL @ JAXST",
     "sport": "CFB",
-    "sideA": "BOISE",
-    "sideB": "TEXAS",
+    "sideA": "UL",
+    "sideB": "JAXST",
     "lines": [
       {
         "book": "CBS",
-        "value": 19.5,
-        "open": 20.5,
-        "openTimestamp": 1797130751000
+        "value": -2.5,
+        "open": -1.5
       }
     ],
-    "kickoff": "Sat, Dec 19, 2026 · 2:30 PM CT",
-    "kickoffTs": 1797712200000,
-    "score": {
-      "a": 18,
-      "b": 44
-    },
     "conferences": []
   },
   {
-    "matchup": "IOWA @ TENN",
+    "matchup": "TXSA @ AF",
     "sport": "CFB",
-    "sideA": "IOWA",
-    "sideB": "TENN",
+    "sideA": "TXSA",
+    "sideB": "AF",
     "lines": [
       {
         "book": "CBS",
-        "value": 3.5,
-        "open": 5.5,
-        "openTimestamp": 1796730865000
+        "value": 10,
+        "open": 7.5
       }
     ],
-    "kickoff": "Sat, Dec 19, 2026 · 11:00 AM CT",
-    "kickoffTs": 1797699600000,
-    "score": {
-      "a": 25,
-      "b": 24
-    },
-    "conferences": [
-      "Big Ten"
-    ],
-    "rankA": 11,
-    "ranked": true
+    "conferences": []
   },
   {
-    "matchup": "IND @ BYU",
+    "matchup": "STNFRD @ OREGST",
     "sport": "CFB",
-    "sideA": "IND",
-    "sideB": "BYU",
+    "sideA": "STNFRD",
+    "sideB": "OREGST",
     "lines": [
       {
         "book": "CBS",
         "value": 1.5,
-        "open": -1.5,
-        "openTimestamp": 1796730865000
+        "open": 1.5
       }
     ],
-    "kickoff": "Fri, Dec 18, 2026 · 7:00 PM CT",
-    "kickoffTs": 1797642000000,
-    "score": {
-      "a": 21,
-      "b": 31
-    },
-    "conferences": [
-      "Big 12"
-    ],
-    "rankB": 10,
-    "ranked": true
-  },
-  {
-    "matchup": "CINCY @ BAMA",
-    "sport": "CFB",
-    "sideA": "CINCY",
-    "sideB": "BAMA",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 14.5,
-        "open": 15.5,
-        "openTimestamp": 1797130751000
-      }
-    ],
-    "kickoff": "Fri, Dec 18, 2026 · 1:30 PM CT",
-    "kickoffTs": 1797622200000,
-    "score": {
-      "a": 27,
-      "b": 37
-    },
     "conferences": []
   },
   {
-    "matchup": "UCONN @ FAU",
+    "matchup": "LIB @ NMEX",
     "sport": "CFB",
-    "sideA": "UCONN",
-    "sideB": "FAU",
+    "sideA": "LIB",
+    "sideB": "NMEX",
     "lines": [
       {
         "book": "CBS",
-        "value": 1.5,
-        "open": -6.5,
-        "openTimestamp": 1797130751000
+        "value": -3.5,
+        "open": -3.5
       }
     ],
-    "kickoff": "Fri, Dec 18, 2026 · 10:00 AM CT",
-    "kickoffTs": 1797609600000,
-    "score": {
-      "a": 42,
-      "b": 17
-    },
     "conferences": []
   },
   {
-    "matchup": "SALA @ FRESNO",
+    "matchup": "WYO @ TULANE",
     "sport": "CFB",
-    "sideA": "SALA",
-    "sideB": "FRESNO",
+    "sideA": "WYO",
+    "sideB": "TULANE",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": -1.5,
+        "open": -3.5
+      }
+    ],
+    "kickoff": "Thu, Dec 24, 2026 · 1:30 PM CT",
+    "kickoffTs": 1798140600000,
+    "conferences": []
+  },
+  {
+    "matchup": "SDGST @ UNLV",
+    "sport": "CFB",
+    "sideA": "SDGST",
+    "sideB": "UNLV",
     "lines": [
       {
         "book": "CBS",
         "value": 2.5,
+        "open": 2.5
+      }
+    ],
+    "conferences": []
+  },
+  {
+    "matchup": "UVA @ NWEST",
+    "sport": "CFB",
+    "sideA": "UVA",
+    "sideB": "NWEST",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 2.5,
+        "open": -1.5
+      }
+    ],
+    "conferences": []
+  },
+  {
+    "matchup": "JMAD @ PITT",
+    "sport": "CFB",
+    "sideA": "JMAD",
+    "sideB": "PITT",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": -4.5,
+        "open": -3.5
+      }
+    ],
+    "conferences": []
+  },
+  {
+    "matchup": "ILL @ UNC",
+    "sport": "CFB",
+    "sideA": "ILL",
+    "sideB": "UNC",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 6.5,
+        "open": 2.5,
+        "openTimestamp": 1797669092000
+      },
+      {
+        "book": "SBD",
+        "value": 6.5,
+        "open": 3,
+        "openTimestamp": 1797669092000
+      }
+    ],
+    "kickoff": "Sat, Dec 26, 2026 · 2:30 PM CT",
+    "kickoffTs": 1798317000000,
+    "public": 57.7,
+    "conferences": []
+  },
+  {
+    "matchup": "MRSHL @ CMICH",
+    "sport": "CFB",
+    "sideA": "MRSHL",
+    "sideB": "CMICH",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": -3.5,
+        "open": -2.5
+      }
+    ],
+    "conferences": []
+  },
+  {
+    "matchup": "MINN @ UCF",
+    "sport": "CFB",
+    "sideA": "MINN",
+    "sideB": "UCF",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 3,
+        "open": 1.5,
+        "openTimestamp": 1797669092000
+      },
+      {
+        "book": "SBD",
+        "value": 3,
+        "open": 2,
+        "openTimestamp": 1797669092000
+      }
+    ],
+    "kickoff": "Sat, Dec 26, 2026 · 6:30 PM CT",
+    "kickoffTs": 1798331400000,
+    "public": 53.5,
+    "conferences": [
+      "Big 12"
+    ]
+  },
+  {
+    "matchup": "ARMY @ VATECH",
+    "sport": "CFB",
+    "sideA": "ARMY",
+    "sideB": "VATECH",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 2.5,
+        "open": 2.5
+      }
+    ],
+    "conferences": []
+  },
+  {
+    "matchup": "DUKE @ ARIZ",
+    "sport": "CFB",
+    "sideA": "DUKE",
+    "sideB": "ARIZ",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 5.5,
+        "open": 6.5,
+        "openTimestamp": 1797669092000
+      },
+      {
+        "book": "SBD",
+        "value": 5,
         "open": 6,
-        "openTimestamp": 1797130751000
+        "openTimestamp": 1797669092000
       }
     ],
-    "kickoff": "Wed, Dec 16, 2026 · 6:30 PM CT",
-    "kickoffTs": 1797467400000,
-    "score": {
-      "a": 7,
-      "b": 38
-    },
-    "conferences": []
-  },
-  {
-    "matchup": "BUFF @ NTEXAS",
-    "sport": "CFB",
-    "sideA": "BUFF",
-    "sideB": "NTEXAS",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 14,
-        "open": 11.5,
-        "openTimestamp": 1797130751000
-      }
-    ],
-    "kickoff": "Tue, Dec 15, 2026 · 8:00 PM CT",
-    "kickoffTs": 1797386400000,
-    "score": {
-      "a": 35,
-      "b": 44
-    },
-    "conferences": []
-  },
-  {
-    "matchup": "KENSAW @ TULSA",
-    "sport": "CFB",
-    "sideA": "KENSAW",
-    "sideB": "TULSA",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 3.5,
-        "open": 7.5,
-        "openTimestamp": 1797130751000
-      }
-    ],
-    "kickoff": "Tue, Dec 15, 2026 · 4:30 PM CT",
-    "kickoffTs": 1797373800000,
-    "score": {
-      "a": 23,
-      "b": 29
-    },
-    "conferences": []
+    "kickoff": "Mon, Dec 28, 2026 · 4:00 PM CT",
+    "kickoffTs": 1798495200000,
+    "public": 36.8,
+    "conferences": [
+      "ACC"
+    ]
   },
   {
     "matchup": "DEL @ M-OH",
@@ -874,14 +711,14 @@
     "lines": [
       {
         "book": "SBD",
-        "value": -2.5,
+        "value": -2,
         "open": 2.5,
         "openTimestamp": 1797669092000
       }
     ],
     "kickoff": "Tue, Dec 22, 2026 · 12:30 PM CT",
     "kickoffTs": 1797964200000,
-    "public": 30.8,
+    "public": 31.7,
     "conferences": []
   },
   {
@@ -899,7 +736,7 @@
     ],
     "kickoff": "Tue, Dec 22, 2026 · 4:00 PM CT",
     "kickoffTs": 1797976800000,
-    "public": 67.6,
+    "public": 65.3,
     "conferences": []
   },
   {
@@ -917,7 +754,7 @@
     ],
     "kickoff": "Tue, Dec 22, 2026 · 7:30 PM CT",
     "kickoffTs": 1797989400000,
-    "public": 29.1,
+    "public": 29.6,
     "conferences": [
       "Big 12",
       "Big Ten"
@@ -940,7 +777,7 @@
     ],
     "kickoff": "Wed, Dec 23, 2026 · 1:00 PM CT",
     "kickoffTs": 1798052400000,
-    "public": 42.7,
+    "public": 43.1,
     "conferences": []
   },
   {
@@ -951,7 +788,7 @@
     "lines": [
       {
         "book": "SBD",
-        "value": 9.5,
+        "value": 10,
         "open": 7.5,
         "openTimestamp": 1797669092000
       }
@@ -976,7 +813,7 @@
     ],
     "kickoff": "Wed, Dec 23, 2026 · 6:30 PM CT",
     "kickoffTs": 1798072200000,
-    "public": 28.8,
+    "public": 29.3,
     "conferences": [
       "ACC"
     ]
@@ -1009,14 +846,14 @@
     "lines": [
       {
         "book": "SBD",
-        "value": -2,
+        "value": -2.5,
         "open": -3,
         "openTimestamp": 1797669092000
       }
     ],
     "kickoff": "Thu, Dec 24, 2026 · 1:30 PM CT",
     "kickoffTs": 1798140600000,
-    "public": 45.9,
+    "public": 46.5,
     "conferences": []
   },
   {
@@ -1034,7 +871,7 @@
     ],
     "kickoff": "Thu, Dec 24, 2026 · 6:00 PM CT",
     "kickoffTs": 1798156800000,
-    "public": 48.7,
+    "public": 49,
     "conferences": []
   },
   {
@@ -1052,7 +889,7 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 11:00 AM CT",
     "kickoffTs": 1798304400000,
-    "public": 43.6,
+    "public": 43.1,
     "conferences": [
       "ACC",
       "Big Ten"
@@ -1066,36 +903,15 @@
     "lines": [
       {
         "book": "SBD",
-        "value": -5,
+        "value": -4.5,
         "open": -3,
         "openTimestamp": 1797669092000
       }
     ],
     "kickoff": "Sat, Dec 26, 2026 · 1:00 PM CT",
     "kickoffTs": 1798311600000,
-    "public": 36.7,
+    "public": 38.2,
     "conferences": [
-      "ACC"
-    ]
-  },
-  {
-    "matchup": "ILL @ UNC",
-    "sport": "CFB",
-    "sideA": "ILL",
-    "sideB": "UNC",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 6.5,
-        "open": 3,
-        "openTimestamp": 1797669092000
-      }
-    ],
-    "kickoff": "Sat, Dec 26, 2026 · 2:30 PM CT",
-    "kickoffTs": 1798317000000,
-    "public": 57.8,
-    "conferences": [
-      "Big Ten",
       "ACC"
     ]
   },
@@ -1114,29 +930,8 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 4:30 PM CT",
     "kickoffTs": 1798324200000,
-    "public": 42.9,
+    "public": 43.4,
     "conferences": []
-  },
-  {
-    "matchup": "MINN @ UCF",
-    "sport": "CFB",
-    "sideA": "MINN",
-    "sideB": "UCF",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 3,
-        "open": 2,
-        "openTimestamp": 1797669092000
-      }
-    ],
-    "kickoff": "Sat, Dec 26, 2026 · 6:30 PM CT",
-    "kickoffTs": 1798331400000,
-    "public": 53.6,
-    "conferences": [
-      "Big Ten",
-      "Big 12"
-    ]
   },
   {
     "matchup": "ARMY @ VT",
@@ -1153,33 +948,10 @@
     ],
     "kickoff": "Mon, Dec 28, 2026 · 1:00 PM CT",
     "kickoffTs": 1798484400000,
-    "public": 40.5,
+    "public": 41,
     "conferences": [
       "ACC"
     ]
-  },
-  {
-    "matchup": "DUKE @ ARIZ",
-    "sport": "CFB",
-    "sideA": "DUKE",
-    "sideB": "ARIZ",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 5,
-        "open": 6,
-        "openTimestamp": 1797669092000
-      }
-    ],
-    "kickoff": "Mon, Dec 28, 2026 · 4:00 PM CT",
-    "kickoffTs": 1798495200000,
-    "public": 36.8,
-    "conferences": [
-      "ACC",
-      "Big 12"
-    ],
-    "rankB": 14,
-    "ranked": true
   },
   {
     "matchup": "DEN @ KC",
@@ -12550,6 +12322,20 @@
     "kickoffOnly": true
   },
   {
+    "matchup": "IND @ BYU",
+    "kickoff": "Fri, Dec 18, 2026 · 7:00 PM CT",
+    "kickoffTs": 1797642000000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "IOWA @ TENN",
+    "kickoff": "Sat, Dec 19, 2026 · 11:00 AM CT",
+    "kickoffTs": 1797699600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
     "matchup": "BSU @ TEX",
     "kickoff": "Sat, Dec 19, 2026 · 2:30 PM CT",
     "kickoffTs": 1797712200000,
@@ -12581,6 +12367,174 @@
     "matchup": "BUFF @ UNT",
     "kickoff": "Tue, Dec 15, 2026 · 8:00 PM CT",
     "kickoffTs": 1797386400000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "KENSAW @ TULSA",
+    "kickoff": "Tue, Dec 15, 2026 · 4:30 PM CT",
+    "kickoffTs": 1797373800000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "BUFF @ NTEXAS",
+    "kickoff": "Tue, Dec 15, 2026 · 8:00 PM CT",
+    "kickoffTs": 1797386400000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "SALA @ FRESNO",
+    "kickoff": "Wed, Dec 16, 2026 · 6:30 PM CT",
+    "kickoffTs": 1797467400000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "UCONN @ FAU",
+    "kickoff": "Fri, Dec 18, 2026 · 10:00 AM CT",
+    "kickoffTs": 1797609600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "CINCY @ BAMA",
+    "kickoff": "Fri, Dec 18, 2026 · 1:30 PM CT",
+    "kickoffTs": 1797622200000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "BOISE @ TEXAS",
+    "kickoff": "Sat, Dec 19, 2026 · 2:30 PM CT",
+    "kickoffTs": 1797712200000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "TXTECH @ MIAMI",
+    "kickoff": "Sat, Dec 19, 2026 · 6:30 PM CT",
+    "kickoffTs": 1797726600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "APLST @ MTSU",
+    "kickoff": "Mon, Dec 21, 2026 · 10:00 AM CT",
+    "kickoffTs": 1797868800000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "WMICH @ TXSTSM",
+    "kickoff": "Mon, Dec 21, 2026 · 1:30 PM CT",
+    "kickoffTs": 1797881400000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "SF @ LAC",
+    "kickoff": "Thu, Dec 17, 2026 · 7:15 PM CT",
+    "kickoffTs": 1797556500000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "SEA @ PHI",
+    "kickoff": "Sat, Dec 19, 2026 · 4:00 PM CT",
+    "kickoffTs": 1797717600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "CHI @ BUF",
+    "kickoff": "Sat, Dec 19, 2026 · 7:20 PM CT",
+    "kickoffTs": 1797729600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "CIN @ CAR",
+    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
+    "kickoffTs": 1797789600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "MIA @ GB",
+    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
+    "kickoffTs": 1797789600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "JAC @ HOU",
+    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
+    "kickoffTs": 1797789600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "CLE @ NYG",
+    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
+    "kickoffTs": 1797789600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "BAL @ PIT",
+    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
+    "kickoffTs": 1797789600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "NO @ TB",
+    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
+    "kickoffTs": 1797789600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "IND @ TEN",
+    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
+    "kickoffTs": 1797789600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "ATL @ WAS",
+    "kickoff": "Sun, Dec 20, 2026 · 12:00 PM CT",
+    "kickoffTs": 1797789600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "NYJ @ ARI",
+    "kickoff": "Sun, Dec 20, 2026 · 3:05 PM CT",
+    "kickoffTs": 1797800700000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "DAL @ LAR",
+    "kickoff": "Sun, Dec 20, 2026 · 3:25 PM CT",
+    "kickoffTs": 1797801900000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "DEN @ LV",
+    "kickoff": "Sun, Dec 20, 2026 · 3:25 PM CT",
+    "kickoffTs": 1797801900000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "DET @ MIN",
+    "kickoff": "Sun, Dec 20, 2026 · 7:20 PM CT",
+    "kickoffTs": 1797816000000,
     "lines": [],
     "kickoffOnly": true
   },
