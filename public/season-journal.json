@@ -33729,7 +33729,7 @@
     "Big Ten"
    ],
    "kickoffTs": 1798304400000,
-   "publicPctA": 39.2,
+   "publicPctA": 40.4,
    "injuryExcluded": false
   },
   "CFB|JMU @ PITT": {
@@ -33747,7 +33747,7 @@
     "ACC"
    ],
    "kickoffTs": 1798311600000,
-   "publicPctA": 47.3,
+   "publicPctA": 46.4,
    "injuryExcluded": false
   },
   "CFB|ILL @ UNC": {
@@ -33767,7 +33767,7 @@
    },
    "conferences": [],
    "kickoffTs": 1798317000000,
-   "publicPctA": 51.1,
+   "publicPctA": 51.6,
    "injuryExcluded": false
   },
   "CFB|MRSH @ CMU": {
@@ -33783,7 +33783,7 @@
    },
    "conferences": [],
    "kickoffTs": 1798324200000,
-   "publicPctA": 41.5,
+   "publicPctA": 44.2,
    "injuryExcluded": false
   },
   "CFB|MINN @ UCF": {
@@ -33805,7 +33805,7 @@
     "Big 12"
    ],
    "kickoffTs": 1798331400000,
-   "publicPctA": 55.2,
+   "publicPctA": 53.3,
    "injuryExcluded": false
   },
   "CFB|ARMY @ VT": {
@@ -33823,7 +33823,7 @@
     "ACC"
    ],
    "kickoffTs": 1798484400000,
-   "publicPctA": 53,
+   "publicPctA": 52.4,
    "injuryExcluded": false
   },
   "CFB|DUKE @ ARIZ": {
@@ -33846,27 +33846,29 @@
    ],
    "ranked": true,
    "kickoffTs": 1798495200000,
-   "publicPctA": 32.5,
+   "publicPctA": 31.6,
    "injuryExcluded": false
   },
   "NFL|HOU @ PHI": {
+   "final": true,
    "sport": "NFL",
    "matchup": "HOU @ PHI",
    "sideA": "HOU",
    "sideB": "PHI",
-   "lines": {
-    "SBD": {
-     "value": -6.5,
-     "open": 2.5
-    },
-    "CBS": {
-     "value": -6,
-     "open": -6.5
-    }
-   },
    "kickoffTs": 1798161300000,
+   "score": {
+    "a": 17,
+    "b": 13
+   },
+   "openAvg": 2.5,
+   "closeAvg": -6.5,
    "publicPctA": 63.8,
-   "injuryExcluded": false
+   "movementSide": "A",
+   "publicMajority": "A",
+   "isRlm": false,
+   "injuryExcluded": false,
+   "sharpSide": "HOU",
+   "result": "loss"
   },
   "NFL|GB @ CHI": {
    "sport": "NFL",
@@ -33884,7 +33886,7 @@
     }
    },
    "kickoffTs": 1798221600000,
-   "publicPctA": 40,
+   "publicPctA": 39.6,
    "injuryExcluded": true
   },
   "NFL|BUF @ DEN": {
@@ -33903,7 +33905,7 @@
     }
    },
    "kickoffTs": 1798234200000,
-   "publicPctA": 53.2,
+   "publicPctA": 54.7,
    "injuryExcluded": true
   },
   "NFL|LAR @ SEA": {
@@ -33917,12 +33919,12 @@
      "open": 1.5
     },
     "CBS": {
-     "value": 3.5,
+     "value": 4,
      "open": 5.5
     }
    },
    "kickoffTs": 1798247700000,
-   "publicPctA": 49.2,
+   "publicPctA": 47.9,
    "injuryExcluded": true
   },
   "NFL|CIN @ IND": {
@@ -33941,7 +33943,7 @@
     }
    },
    "kickoffTs": 1798320600000,
-   "publicPctA": 84.5,
+   "publicPctA": 85.1,
    "injuryExcluded": true
   },
   "NFL|WAS @ MIN": {
@@ -33960,7 +33962,7 @@
     }
    },
    "kickoffTs": 1798333200000,
-   "publicPctA": 26.1,
+   "publicPctA": 28.1,
    "injuryExcluded": true
   },
   "NFL|CLE @ BAL": {
@@ -33979,7 +33981,7 @@
     }
    },
    "kickoffTs": 1798394400000,
-   "publicPctA": 85.9,
+   "publicPctA": 86.2,
    "injuryExcluded": false
   },
   "NFL|LAC @ MIA": {
@@ -33998,7 +34000,7 @@
     }
    },
    "kickoffTs": 1798394400000,
-   "publicPctA": 54.5,
+   "publicPctA": 56.6,
    "injuryExcluded": false
   },
   "NFL|ARI @ NO": {
@@ -34013,11 +34015,11 @@
     },
     "CBS": {
      "value": 6.5,
-     "open": 3.5
+     "open": 6.5
     }
    },
    "kickoffTs": 1798394400000,
-   "publicPctA": 42.2,
+   "publicPctA": 38.8,
    "injuryExcluded": true
   },
   "NFL|NE @ NYJ": {
@@ -34036,7 +34038,7 @@
     }
    },
    "kickoffTs": 1798394400000,
-   "publicPctA": 88.5,
+   "publicPctA": 88.4,
    "injuryExcluded": false
   },
   "NFL|TB @ ATL": {
@@ -34055,7 +34057,7 @@
     }
    },
    "kickoffTs": 1798394400000,
-   "publicPctA": 63.5,
+   "publicPctA": 62.2,
    "injuryExcluded": false
   },
   "NFL|CAR @ PIT": {
@@ -34074,7 +34076,7 @@
     }
    },
    "kickoffTs": 1798394400000,
-   "publicPctA": 72.3,
+   "publicPctA": 71.9,
    "injuryExcluded": false
   },
   "NFL|TEN @ LV": {
@@ -34093,7 +34095,7 @@
     }
    },
    "kickoffTs": 1798405500000,
-   "publicPctA": 53.9,
+   "publicPctA": 53.2,
    "injuryExcluded": false
   },
   "NFL|SF @ KC": {
@@ -34112,7 +34114,7 @@
     }
    },
    "kickoffTs": 1798406700000,
-   "publicPctA": 68.1,
+   "publicPctA": 68.2,
    "injuryExcluded": false
   },
   "NFL|JAC @ DAL": {
@@ -34131,7 +34133,7 @@
     }
    },
    "kickoffTs": 1798420800000,
-   "publicPctA": 56.7,
+   "publicPctA": 59.9,
    "injuryExcluded": false
   },
   "NFL|NYG @ DET": {
@@ -34150,7 +34152,7 @@
     }
    },
    "kickoffTs": 1798506900000,
-   "publicPctA": 26.6,
+   "publicPctA": 26.7,
    "injuryExcluded": false
   },
   "CFB|DE @ MIAOH": {
@@ -34315,18 +34317,24 @@
    "result": "loss"
   },
   "CFB|SDGST @ UNLV": {
+   "final": true,
    "sport": "CFB",
    "matchup": "SDGST @ UNLV",
    "sideA": "SDGST",
    "sideB": "UNLV",
-   "lines": {
-    "CBS": {
-     "value": 7,
-     "open": 2.5
-    }
-   },
    "conferences": [],
-   "injuryExcluded": false
+   "score": {
+    "a": 25,
+    "b": 47
+   },
+   "openAvg": 2.5,
+   "closeAvg": 7,
+   "movementSide": "B",
+   "publicMajority": null,
+   "isRlm": false,
+   "injuryExcluded": false,
+   "sharpSide": "UNLV",
+   "result": "win"
   },
   "CFB|UVA @ NWEST": {
    "sport": "CFB",
