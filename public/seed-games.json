@@ -1,58 +1,5 @@
 [
   {
-    "matchup": "BUF @ DEN",
-    "sport": "NFL",
-    "sideA": "BUF",
-    "sideB": "DEN",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": -3,
-        "open": -2.5,
-        "openTimestamp": 1797809974000
-      },
-      {
-        "book": "SBD",
-        "value": -3,
-        "open": -1.5,
-        "openTimestamp": 1797809974000
-      }
-    ],
-    "kickoff": "Fri, Dec 25, 2026 · 3:30 PM CT",
-    "kickoffTs": 1798234200000,
-    "public": 50.7
-  },
-  {
-    "matchup": "LAR @ SEA",
-    "sport": "NFL",
-    "sideA": "LAR",
-    "sideB": "SEA",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 4,
-        "open": 5.5,
-        "openTimestamp": 1797809974000
-      },
-      {
-        "book": "SBD",
-        "value": 4,
-        "open": 1.5,
-        "openTimestamp": 1797809974000
-      }
-    ],
-    "kickoff": "Fri, Dec 25, 2026 · 7:15 PM CT",
-    "kickoffTs": 1798247700000,
-    "public": 48.3,
-    "injuriesB": [
-      {
-        "name": "S. Darnold",
-        "position": "QB",
-        "status": "Out"
-      }
-    ]
-  },
-  {
     "matchup": "CIN @ IND",
     "sport": "NFL",
     "sideA": "CIN",
@@ -73,7 +20,7 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 3:30 PM CT",
     "kickoffTs": 1798320600000,
-    "public": 85.2,
+    "public": 84.7,
     "injuriesA": [
       {
         "name": "S. Bozeman",
@@ -110,7 +57,7 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 7:00 PM CT",
     "kickoffTs": 1798333200000,
-    "public": 29.2,
+    "public": 30.1,
     "injuriesA": [
       {
         "name": "C. Omenihu",
@@ -147,7 +94,7 @@
     ],
     "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
     "kickoffTs": 1798394400000,
-    "public": 61,
+    "public": 60.7,
     "injuriesA": [
       {
         "name": "B. Irving",
@@ -162,13 +109,13 @@
     ],
     "injuriesB": [
       {
-        "name": "D. London",
-        "position": "WR",
+        "name": "B. Robinson",
+        "position": "RB",
         "status": "Out"
       },
       {
-        "name": "B. Robinson",
-        "position": "RB",
+        "name": "D. London",
+        "position": "WR",
         "status": "Out"
       }
     ]
@@ -187,14 +134,14 @@
       },
       {
         "book": "SBD",
-        "value": -2.5,
+        "value": -3,
         "open": 1.5,
         "openTimestamp": 1797809974000
       }
     ],
     "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
     "kickoffTs": 1798394400000,
-    "public": 70.9,
+    "public": 71.1,
     "injuriesA": [
       {
         "name": "P. Jones II",
@@ -224,7 +171,7 @@
     ],
     "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
     "kickoffTs": 1798394400000,
-    "public": 85.9,
+    "public": 85.1,
     "injuriesA": [
       {
         "name": "T. Campbell",
@@ -259,14 +206,14 @@
       },
       {
         "book": "SBD",
-        "value": -4.5,
+        "value": -4,
         "open": -5,
         "openTimestamp": 1797809974000
       }
     ],
     "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
     "kickoffTs": 1798394400000,
-    "public": 57.6,
+    "public": 57.7,
     "injuriesA": [
       {
         "name": "D. Henley",
@@ -303,7 +250,7 @@
     ],
     "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
     "kickoffTs": 1798394400000,
-    "public": 37.4,
+    "public": 37.5,
     "injuriesA": [
       {
         "name": "M. Wilson",
@@ -338,14 +285,14 @@
       },
       {
         "book": "SBD",
-        "value": 2.5,
+        "value": 3,
         "open": -1,
         "openTimestamp": 1797809974000
       }
     ],
     "kickoff": "Sun, Dec 27, 2026 · 12:00 PM CT",
     "kickoffTs": 1798394400000,
-    "public": 88.3,
+    "public": 88.1,
     "injuriesA": [
       {
         "name": "R. Gilliam",
@@ -375,16 +322,16 @@
     ],
     "kickoff": "Sun, Dec 27, 2026 · 3:05 PM CT",
     "kickoffTs": 1798405500000,
-    "public": 52.5,
+    "public": 52.2,
     "injuriesA": [
-      {
-        "name": "J. Franklin-Myers",
-        "position": "DE",
-        "status": "Out"
-      },
       {
         "name": "C. Tate",
         "position": "WR",
+        "status": "Out"
+      },
+      {
+        "name": "J. Franklin-Myers",
+        "position": "DE",
         "status": "Out"
       },
       {
@@ -422,7 +369,7 @@
     ],
     "kickoff": "Sun, Dec 27, 2026 · 3:25 PM CT",
     "kickoffTs": 1798406700000,
-    "public": 66.9,
+    "public": 67,
     "injuriesA": [
       {
         "name": "D. Lenoir",
@@ -497,7 +444,54 @@
     ],
     "kickoff": "Mon, Dec 28, 2026 · 7:15 PM CT",
     "kickoffTs": 1798506900000,
-    "public": 25.1
+    "public": 25.5
+  },
+  {
+    "matchup": "LAR @ SEA",
+    "sport": "NFL",
+    "sideA": "LAR",
+    "sideB": "SEA",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 4,
+        "open": 1.5,
+        "openTimestamp": 1797809974000
+      }
+    ],
+    "kickoff": "Fri, Dec 25, 2026 · 7:15 PM CT",
+    "kickoffTs": 1798247700000,
+    "score": {
+      "a": 13,
+      "b": 20
+    },
+    "injuriesB": [
+      {
+        "name": "S. Darnold",
+        "position": "QB",
+        "status": "Out"
+      }
+    ]
+  },
+  {
+    "matchup": "BUF @ DEN",
+    "sport": "NFL",
+    "sideA": "BUF",
+    "sideB": "DEN",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": -3,
+        "open": -1.5,
+        "openTimestamp": 1797809974000
+      }
+    ],
+    "kickoff": "Fri, Dec 25, 2026 · 3:30 PM CT",
+    "kickoffTs": 1798234200000,
+    "score": {
+      "a": 24,
+      "b": 20
+    }
   },
   {
     "matchup": "GB @ CHI",
@@ -508,7 +502,7 @@
       {
         "book": "CBS",
         "value": 3.5,
-        "open": 1.5,
+        "open": 4.5,
         "openTimestamp": 1797809974000
       }
     ],
@@ -554,7 +548,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 2.5,
+        "value": 3,
         "open": -1.5,
         "openTimestamp": 1797904255000
       }
@@ -569,7 +563,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -5.5,
+        "value": -6.5,
         "open": -3.5,
         "openTimestamp": 1797904255000
       }
@@ -584,20 +578,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 7,
+        "value": 7.5,
         "open": 2.5,
         "openTimestamp": 1797669092000
       },
       {
         "book": "SBD",
-        "value": 7,
+        "value": 7.5,
         "open": 3,
         "openTimestamp": 1797669092000
       }
     ],
     "kickoff": "Sat, Dec 26, 2026 · 2:30 PM CT",
     "kickoffTs": 1798317000000,
-    "public": 48.3,
+    "public": 44.3,
     "conferences": []
   },
   {
@@ -636,7 +630,7 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 6:30 PM CT",
     "kickoffTs": 1798331400000,
-    "public": 51.3,
+    "public": 49.1,
     "conferences": [
       "Big 12"
     ]
@@ -677,7 +671,7 @@
     ],
     "kickoff": "Mon, Dec 28, 2026 · 4:00 PM CT",
     "kickoffTs": 1798495200000,
-    "public": 30.9,
+    "public": 30,
     "conferences": [
       "ACC"
     ]
@@ -870,7 +864,7 @@
     ],
     "kickoff": "Sat, Dec 26, 2026 · 11:00 AM CT",
     "kickoffTs": 1798304400000,
-    "public": 38.6,
+    "public": 38.2,
     "conferences": [
       "ACC",
       "Big Ten"
@@ -884,14 +878,14 @@
     "lines": [
       {
         "book": "SBD",
-        "value": -6,
+        "value": -7,
         "open": -3,
         "openTimestamp": 1797669092000
       }
     ],
     "kickoff": "Sat, Dec 26, 2026 · 1:00 PM CT",
     "kickoffTs": 1798311600000,
-    "public": 46.6,
+    "public": 48.3,
     "conferences": [
       "ACC"
     ]
@@ -904,14 +898,14 @@
     "lines": [
       {
         "book": "SBD",
-        "value": -3.5,
+        "value": -4,
         "open": -2.5,
         "openTimestamp": 1797669092000
       }
     ],
     "kickoff": "Sat, Dec 26, 2026 · 4:30 PM CT",
     "kickoffTs": 1798324200000,
-    "public": 43.8,
+    "public": 46.9,
     "conferences": []
   },
   {
@@ -929,7 +923,7 @@
     ],
     "kickoff": "Mon, Dec 28, 2026 · 1:00 PM CT",
     "kickoffTs": 1798484400000,
-    "public": 51.9,
+    "public": 50.2,
     "conferences": [
       "ACC"
     ]
