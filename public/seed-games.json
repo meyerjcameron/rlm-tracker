@@ -20,7 +20,7 @@
     ],
     "kickoff": "Thu, Dec 31, 2026 · 7:15 PM CT",
     "kickoffTs": 1798766100000,
-    "public": 35.8,
+    "public": 35.1,
     "injuriesA": [
       {
         "name": "K. Hamilton",
@@ -67,7 +67,7 @@
     ],
     "kickoff": "Sat, Jan 2, 2027 · 3:30 PM CT",
     "kickoffTs": 1798925400000,
-    "public": 52.3
+    "public": 45.9
   },
   {
     "matchup": "KC @ LAC",
@@ -90,7 +90,7 @@
     ],
     "kickoff": "Sat, Jan 2, 2027 · 7:00 PM CT",
     "kickoffTs": 1798938000000,
-    "public": 81.7,
+    "public": 81.9,
     "injuriesA": [
       {
         "name": "B. VanSumeren",
@@ -120,7 +120,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 71.6
+    "public": 60.4
   },
   {
     "matchup": "NO @ ATL",
@@ -137,13 +137,13 @@
       {
         "book": "SBD",
         "value": -2.5,
-        "open": 0.5,
+        "open": 1,
         "openTimestamp": 1798414622000
       }
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 65.1
+    "public": 64.6
   },
   {
     "matchup": "SEA @ CAR",
@@ -166,7 +166,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 48.4,
+    "public": 44,
     "injuriesA": [
       {
         "name": "S. Darnold",
@@ -196,7 +196,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 28.1,
+    "public": 26,
     "injuriesB": [
       {
         "name": "M. Burton",
@@ -226,7 +226,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 63.4,
+    "public": 59.9,
     "injuriesA": [
       {
         "name": "J. McCarthy",
@@ -256,7 +256,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 69.7
+    "public": 73.1
   },
   {
     "matchup": "MIN @ NYJ",
@@ -279,7 +279,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 55.4
+    "public": 51.2
   },
   {
     "matchup": "PIT @ TEN",
@@ -302,7 +302,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 54.1,
+    "public": 51.3,
     "injuriesB": [
       {
         "name": "J. Williams",
@@ -332,7 +332,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 3:05 PM CT",
     "kickoffTs": 1799010300000,
-    "public": 74.4,
+    "public": 78,
     "injuriesB": [
       {
         "name": "M. Wilson",
@@ -362,7 +362,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 3:25 PM CT",
     "kickoffTs": 1799011500000,
-    "public": 79.8,
+    "public": 81.4,
     "injuriesB": [
       {
         "name": "N. Sewell",
@@ -392,7 +392,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 3:25 PM CT",
     "kickoffTs": 1799011500000,
-    "public": 37.4
+    "public": 35.7
   },
   {
     "matchup": "DEN @ NE",
@@ -415,7 +415,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 7:20 PM CT",
     "kickoffTs": 1799025600000,
-    "public": 67.3,
+    "public": 74.1,
     "injuriesA": [
       {
         "name": "A. Singleton",
@@ -452,7 +452,7 @@
     ],
     "kickoff": "Mon, Jan 4, 2027 · 7:15 PM CT",
     "kickoffTs": 1799111700000,
-    "public": 31.9,
+    "public": 29.4,
     "injuriesA": [
       {
         "name": "T. Togiai",
@@ -460,27 +460,6 @@
         "status": "Out"
       }
     ]
-  },
-  {
-    "matchup": "MIAMI @ UTAH",
-    "sport": "CFB",
-    "sideA": "MIAMI",
-    "sideB": "UTAH",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": -1,
-        "open": -2.5,
-        "openTimestamp": 1798576574000
-      }
-    ],
-    "kickoff": "Wed, Dec 30, 2026 · 6:30 PM CT",
-    "kickoffTs": 1798677000000,
-    "conferences": [
-      "Big 12"
-    ],
-    "rankB": 2,
-    "ranked": true
   },
   {
     "matchup": "FLA @ NEB",
@@ -503,7 +482,7 @@
     ],
     "kickoff": "Thu, Dec 31, 2026 · 11:00 AM CT",
     "kickoffTs": 1798736400000,
-    "public": 72.6,
+    "public": 68.4,
     "conferences": []
   },
   {
@@ -514,20 +493,20 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 9.5,
+        "value": 10,
         "open": 4.5,
         "openTimestamp": 1798358770000
       },
       {
         "book": "SBD",
-        "value": 9.5,
+        "value": 10,
         "open": 4.5,
         "openTimestamp": 1798358770000
       }
     ],
     "kickoff": "Thu, Dec 31, 2026 · 1:00 PM CT",
     "kickoffTs": 1798743600000,
-    "public": 40.9,
+    "public": 40.8,
     "conferences": [
       "ACC",
       "Big Ten"
@@ -556,7 +535,7 @@
     ],
     "kickoff": "Thu, Dec 31, 2026 · 2:45 PM CT",
     "kickoffTs": 1798749900000,
-    "public": 39.1,
+    "public": 40.9,
     "conferences": [
       "Big Ten"
     ],
@@ -592,14 +571,14 @@
       },
       {
         "book": "SBD",
-        "value": 7,
+        "value": 10.5,
         "open": 10.5,
         "openTimestamp": 1798358770000
       }
     ],
     "kickoff": "Fri, Jan 1, 2027 · 11:00 AM CT",
     "kickoffTs": 1798822800000,
-    "public": 57.9,
+    "public": 58.6,
     "conferences": [
       "Big Ten"
     ],
@@ -627,7 +606,7 @@
     ],
     "kickoff": "Fri, Jan 1, 2027 · 3:00 PM CT",
     "kickoffTs": 1798837200000,
-    "public": 57,
+    "public": 56.6,
     "conferences": [
       "Big 12"
     ],
@@ -714,6 +693,31 @@
     "conferences": [
       "SEC"
     ]
+  },
+  {
+    "matchup": "MIAMI @ UTAH",
+    "sport": "CFB",
+    "sideA": "MIAMI",
+    "sideB": "UTAH",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": -1,
+        "open": -2.5,
+        "openTimestamp": 1798576574000
+      }
+    ],
+    "kickoff": "Wed, Dec 30, 2026 · 6:30 PM CT",
+    "kickoffTs": 1798677000000,
+    "score": {
+      "a": 18,
+      "b": 35
+    },
+    "conferences": [
+      "Big 12"
+    ],
+    "rankB": 2,
+    "ranked": true
   },
   {
     "matchup": "PSU @ UK",
@@ -815,155 +819,6 @@
       "b": 35
     },
     "conferences": []
-  },
-  {
-    "matchup": "MIA @ UTAH",
-    "sport": "CFB",
-    "sideA": "MIA",
-    "sideB": "UTAH",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": -1.5,
-        "open": -2,
-        "openTimestamp": 1798358770000
-      }
-    ],
-    "kickoff": "Wed, Dec 30, 2026 · 6:30 PM CT",
-    "kickoffTs": 1798677000000,
-    "public": 52.3,
-    "conferences": [
-      "ACC",
-      "Big 12"
-    ],
-    "rankA": 6,
-    "rankB": 2,
-    "ranked": true
-  },
-  {
-    "matchup": "BAY @ MIZZ",
-    "sport": "CFB",
-    "sideA": "BAY",
-    "sideB": "MIZZ",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 2.5,
-        "open": 6.5,
-        "openTimestamp": 1798358770000
-      }
-    ],
-    "kickoff": "Thu, Dec 31, 2026 · 6:30 PM CT",
-    "kickoffTs": 1798763400000,
-    "public": 22.7,
-    "conferences": [
-      "Big 12",
-      "SEC"
-    ]
-  },
-  {
-    "matchup": "TEX @ WAKE",
-    "sport": "CFB",
-    "sideA": "TEX",
-    "sideB": "WAKE",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": -3.5,
-        "open": -3.5,
-        "openTimestamp": 1798358770000
-      }
-    ],
-    "kickoff": "Fri, Jan 1, 2027 · 7:00 PM CT",
-    "kickoffTs": 1798851600000,
-    "public": 25.6,
-    "conferences": [
-      "SEC",
-      "ACC"
-    ],
-    "rankA": 5,
-    "rankB": 4,
-    "ranked": true
-  },
-  {
-    "matchup": "OKLA @ WIS",
-    "sport": "CFB",
-    "sideA": "OKLA",
-    "sideB": "WIS",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": -2.5,
-        "open": -5.5,
-        "openTimestamp": 1798358770000
-      }
-    ],
-    "kickoff": "Sat, Jan 2, 2027 · 11:00 AM CT",
-    "kickoffTs": 1798909200000,
-    "public": 77.2,
-    "conferences": [
-      "SEC",
-      "Big Ten"
-    ],
-    "rankA": 17,
-    "ranked": true
-  },
-  {
-    "matchup": "MEM @ LT",
-    "sport": "CFB",
-    "sideA": "MEM",
-    "sideB": "LT",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": -10.5,
-        "open": 3,
-        "openTimestamp": 1798358770000
-      }
-    ],
-    "kickoff": "Sat, Jan 2, 2027 · 2:30 PM CT",
-    "kickoffTs": 1798921800000,
-    "public": 58.4,
-    "conferences": []
-  },
-  {
-    "matchup": "OHIO @ NDSU",
-    "sport": "CFB",
-    "sideA": "OHIO",
-    "sideB": "NDSU",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 10,
-        "open": 10.5,
-        "openTimestamp": 1798358770000
-      }
-    ],
-    "kickoff": "Sat, Jan 2, 2027 · 3:30 PM CT",
-    "kickoffTs": 1798925400000,
-    "public": 42.5,
-    "conferences": []
-  },
-  {
-    "matchup": "ISU @ LSU",
-    "sport": "CFB",
-    "sideA": "ISU",
-    "sideB": "LSU",
-    "lines": [
-      {
-        "book": "SBD",
-        "value": 7,
-        "open": 6.5,
-        "openTimestamp": 1798358770000
-      }
-    ],
-    "kickoff": "Sat, Jan 2, 2027 · 6:30 PM CT",
-    "kickoffTs": 1798936200000,
-    "public": 19.9,
-    "conferences": [
-      "Big 12",
-      "SEC"
-    ]
   },
   {
     "matchup": "DEN @ KC",
@@ -12820,6 +12675,55 @@
     "matchup": "LOU @ AUB",
     "kickoff": "Wed, Dec 30, 2026 · 10:30 AM CT",
     "kickoffTs": 1798648200000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "MIA @ UTAH",
+    "kickoff": "Wed, Dec 30, 2026 · 6:30 PM CT",
+    "kickoffTs": 1798677000000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "BAY @ MIZZ",
+    "kickoff": "Thu, Dec 31, 2026 · 6:30 PM CT",
+    "kickoffTs": 1798763400000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "TEX @ WAKE",
+    "kickoff": "Fri, Jan 1, 2027 · 7:00 PM CT",
+    "kickoffTs": 1798851600000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "OKLA @ WIS",
+    "kickoff": "Sat, Jan 2, 2027 · 11:00 AM CT",
+    "kickoffTs": 1798909200000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "MEM @ LT",
+    "kickoff": "Sat, Jan 2, 2027 · 2:30 PM CT",
+    "kickoffTs": 1798921800000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "OHIO @ NDSU",
+    "kickoff": "Sat, Jan 2, 2027 · 3:30 PM CT",
+    "kickoffTs": 1798925400000,
+    "lines": [],
+    "kickoffOnly": true
+  },
+  {
+    "matchup": "ISU @ LSU",
+    "kickoff": "Sat, Jan 2, 2027 · 6:30 PM CT",
+    "kickoffTs": 1798936200000,
     "lines": [],
     "kickoffOnly": true
   }
