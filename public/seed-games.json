@@ -1,62 +1,5 @@
 [
   {
-    "matchup": "BAL @ CIN",
-    "sport": "NFL",
-    "sideA": "BAL",
-    "sideB": "CIN",
-    "lines": [
-      {
-        "book": "CBS",
-        "value": 11,
-        "open": 7,
-        "openTimestamp": 1798414622000
-      },
-      {
-        "book": "SBD",
-        "value": 11,
-        "open": 4.5,
-        "openTimestamp": 1798414622000
-      }
-    ],
-    "kickoff": "Thu, Dec 31, 2026 · 7:15 PM CT",
-    "kickoffTs": 1798766100000,
-    "public": 35.4,
-    "injuriesA": [
-      {
-        "name": "K. Hamilton",
-        "position": "SAF",
-        "status": "Out"
-      },
-      {
-        "name": "M. Humphrey",
-        "position": "CB",
-        "status": "Out"
-      },
-      {
-        "name": "R. Stanley",
-        "position": "OT",
-        "status": "Out"
-      }
-    ],
-    "injuriesB": [
-      {
-        "name": "D. Hill",
-        "position": "DB",
-        "status": "Out"
-      },
-      {
-        "name": "S. Bozeman",
-        "position": "LB",
-        "status": "Out"
-      },
-      {
-        "name": "D. Risner",
-        "position": "G",
-        "status": "Out"
-      }
-    ]
-  },
-  {
     "matchup": "WAS @ JAC",
     "sport": "NFL",
     "sideA": "WAS",
@@ -77,7 +20,7 @@
     ],
     "kickoff": "Sat, Jan 2, 2027 · 3:30 PM CT",
     "kickoffTs": 1798925400000,
-    "public": 41.1,
+    "public": 41.6,
     "injuriesB": [
       {
         "name": "W. Milum",
@@ -107,7 +50,7 @@
     ],
     "kickoff": "Sat, Jan 2, 2027 · 7:00 PM CT",
     "kickoffTs": 1798938000000,
-    "public": 81.7,
+    "public": 82.5,
     "injuriesA": [
       {
         "name": "F. Anudike-Uzomah",
@@ -142,14 +85,14 @@
       },
       {
         "book": "SBD",
-        "value": -3.5,
+        "value": -4,
         "open": -4,
         "openTimestamp": 1798414622000
       }
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 54.8
+    "public": 55
   },
   {
     "matchup": "NO @ ATL",
@@ -172,7 +115,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 64.1
+    "public": 63.9
   },
   {
     "matchup": "SEA @ CAR",
@@ -195,7 +138,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 40.4,
+    "public": 39.9,
     "injuriesA": [
       {
         "name": "S. Darnold",
@@ -225,7 +168,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 26.3,
+    "public": 27.3,
     "injuriesB": [
       {
         "name": "M. Burton",
@@ -255,7 +198,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 58.1,
+    "public": 57.5,
     "injuriesA": [
       {
         "name": "J. McCarthy",
@@ -285,7 +228,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 73.1
+    "public": 72.7
   },
   {
     "matchup": "MIN @ NYJ",
@@ -308,7 +251,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 46.5
+    "public": 45.6
   },
   {
     "matchup": "PIT @ TEN",
@@ -331,7 +274,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 48.4,
+    "public": 46.8,
     "injuriesB": [
       {
         "name": "J. Williams",
@@ -361,7 +304,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 3:05 PM CT",
     "kickoffTs": 1799010300000,
-    "public": 76.8,
+    "public": 77.7,
     "injuriesB": [
       {
         "name": "M. Wilson",
@@ -378,7 +321,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 5.5,
+        "value": 6,
         "open": 3.5,
         "openTimestamp": 1798414622000
       },
@@ -391,7 +334,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 3:25 PM CT",
     "kickoffTs": 1799011500000,
-    "public": 83,
+    "public": 82.4,
     "injuriesB": [
       {
         "name": "N. Sewell",
@@ -421,7 +364,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 3:25 PM CT",
     "kickoffTs": 1799011500000,
-    "public": 34.4
+    "public": 32.9
   },
   {
     "matchup": "DEN @ NE",
@@ -481,7 +424,7 @@
     ],
     "kickoff": "Mon, Jan 4, 2027 · 7:15 PM CT",
     "kickoffTs": 1799111700000,
-    "public": 28.4,
+    "public": 28.5,
     "injuriesA": [
       {
         "name": "T. Togiai",
@@ -491,47 +434,31 @@
     ]
   },
   {
-    "matchup": "USC @ MISS",
-    "sport": "CFB",
-    "sideA": "USC",
-    "sideB": "MISS",
+    "matchup": "BAL @ CIN",
+    "sport": "NFL",
+    "sideA": "BAL",
+    "sideB": "CIN",
     "lines": [
       {
         "book": "CBS",
-        "value": 7.5,
-        "open": -2.5,
-        "openTimestamp": 1798358770000
-      },
-      {
-        "book": "SBD",
-        "value": 7.5,
-        "open": -2,
-        "openTimestamp": 1798358770000
+        "value": 11.5,
+        "open": 2.5,
+        "openTimestamp": 1798414622000
       }
     ],
-    "kickoff": "Thu, Dec 31, 2026 · 2:45 PM CT",
-    "kickoffTs": 1798749900000,
-    "public": 44.2,
-    "conferences": [
-      "Big Ten"
-    ],
-    "rankA": 12,
-    "ranked": true
-  },
-  {
-    "matchup": "BAYLOR @ MIZZOU",
-    "sport": "CFB",
-    "sideA": "BAYLOR",
-    "sideB": "MIZZOU",
-    "lines": [
+    "kickoff": "Thu, Dec 31, 2026 · 7:15 PM CT",
+    "kickoffTs": 1798766100000,
+    "score": {
+      "a": 30,
+      "b": 37
+    },
+    "injuriesB": [
       {
-        "book": "CBS",
-        "value": 3.5,
-        "open": 7.5,
-        "openTimestamp": 1798517206000
+        "name": "B. Cook",
+        "position": "SAF",
+        "status": "Out"
       }
-    ],
-    "conferences": []
+    ]
   },
   {
     "matchup": "IOWA @ ND",
@@ -541,7 +468,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": 10,
+        "value": 10.5,
         "open": 10,
         "openTimestamp": 1798358770000
       },
@@ -554,7 +481,7 @@
     ],
     "kickoff": "Fri, Jan 1, 2027 · 11:00 AM CT",
     "kickoffTs": 1798822800000,
-    "public": 57.8,
+    "public": 56.6,
     "conferences": [
       "Big Ten"
     ],
@@ -575,14 +502,14 @@
       },
       {
         "book": "SBD",
-        "value": 17,
+        "value": 17.5,
         "open": 17,
         "openTimestamp": 1798358770000
       }
     ],
     "kickoff": "Fri, Jan 1, 2027 · 3:00 PM CT",
     "kickoffTs": 1798837200000,
-    "public": 53.7,
+    "public": 53.5,
     "conferences": [
       "Big 12"
     ],
@@ -669,6 +596,50 @@
     "conferences": [
       "SEC"
     ]
+  },
+  {
+    "matchup": "BAYLOR @ MIZZOU",
+    "sport": "CFB",
+    "sideA": "BAYLOR",
+    "sideB": "MIZZOU",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 3.5,
+        "open": 7.5,
+        "openTimestamp": 1798517206000
+      }
+    ],
+    "score": {
+      "a": 28,
+      "b": 31
+    },
+    "conferences": []
+  },
+  {
+    "matchup": "USC @ MISS",
+    "sport": "CFB",
+    "sideA": "USC",
+    "sideB": "MISS",
+    "lines": [
+      {
+        "book": "CBS",
+        "value": 7.5,
+        "open": -2.5,
+        "openTimestamp": 1798358770000
+      }
+    ],
+    "kickoff": "Thu, Dec 31, 2026 · 2:45 PM CT",
+    "kickoffTs": 1798749900000,
+    "score": {
+      "a": 24,
+      "b": 35
+    },
+    "conferences": [
+      "Big Ten"
+    ],
+    "rankA": 12,
+    "ranked": true
   },
   {
     "matchup": "SMU @ UCLA",
