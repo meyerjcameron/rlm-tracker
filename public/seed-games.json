@@ -20,7 +20,7 @@
     ],
     "kickoff": "Sat, Jan 2, 2027 · 3:30 PM CT",
     "kickoffTs": 1798925400000,
-    "public": 44.3,
+    "public": 42.8,
     "injuriesB": [
       {
         "name": "W. Milum",
@@ -43,14 +43,14 @@
       },
       {
         "book": "SBD",
-        "value": -7.5,
+        "value": -7,
         "open": -6.5,
         "openTimestamp": 1798414622000
       }
     ],
     "kickoff": "Sat, Jan 2, 2027 · 7:00 PM CT",
     "kickoffTs": 1798938000000,
-    "public": 83.2,
+    "public": 84.6,
     "injuriesA": [
       {
         "name": "F. Anudike-Uzomah",
@@ -92,28 +92,28 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 55.1,
+    "public": 55.2,
     "injuriesA": [
       {
-        "name": "O. Speights",
+        "name": "M. Garrett",
         "position": "LB",
         "status": "Out"
       },
       {
-        "name": "M. Garrett",
+        "name": "O. Speights",
         "position": "LB",
         "status": "Out"
       }
     ],
     "injuriesB": [
       {
-        "name": "J. Parrish",
-        "position": "CB",
+        "name": "G. Barton",
+        "position": "C",
         "status": "Out"
       },
       {
-        "name": "G. Barton",
-        "position": "C",
+        "name": "J. Parrish",
+        "position": "CB",
         "status": "Out"
       }
     ]
@@ -139,7 +139,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 64
+    "public": 63.9
   },
   {
     "matchup": "SEA @ CAR",
@@ -162,16 +162,16 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 38.6,
+    "public": 38.2,
     "injuriesA": [
-      {
-        "name": "J. Jobe",
-        "position": "CB",
-        "status": "Out"
-      },
       {
         "name": "D. Lawrence",
         "position": "LB",
+        "status": "Out"
+      },
+      {
+        "name": "J. Jobe",
+        "position": "CB",
         "status": "Out"
       },
       {
@@ -209,7 +209,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 28.8,
+    "public": 29.1,
     "injuriesB": [
       {
         "name": "T. Campbell",
@@ -237,14 +237,14 @@
       },
       {
         "book": "SBD",
-        "value": 2.5,
+        "value": 3,
         "open": 3.5,
         "openTimestamp": 1798414622000
       }
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 59.5,
+    "public": 58.5,
     "injuriesA": [
       {
         "name": "F. Mauigoa",
@@ -281,7 +281,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 71.5,
+    "public": 72.7,
     "injuriesA": [
       {
         "name": "D. Moore",
@@ -311,7 +311,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 44.7,
+    "public": 44.4,
     "injuriesA": [
       {
         "name": "K. Van Noy",
@@ -341,7 +341,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 12:00 PM CT",
     "kickoffTs": 1798999200000,
-    "public": 48.3,
+    "public": 48.7,
     "injuriesB": [
       {
         "name": "C. Flott",
@@ -381,7 +381,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 3:05 PM CT",
     "kickoffTs": 1799010300000,
-    "public": 77.7,
+    "public": 78.5,
     "injuriesB": [
       {
         "name": "D. Burke",
@@ -416,7 +416,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 3:25 PM CT",
     "kickoffTs": 1799011500000,
-    "public": 83.8,
+    "public": 83.4,
     "injuriesA": [
       {
         "name": "B. Branch",
@@ -463,8 +463,13 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 3:25 PM CT",
     "kickoffTs": 1799011500000,
-    "public": 30.5,
+    "public": 30.1,
     "injuriesA": [
+      {
+        "name": "D. Smith",
+        "position": "WR",
+        "status": "Out"
+      },
       {
         "name": "Q. Mitchell",
         "position": "CB",
@@ -473,11 +478,6 @@
       {
         "name": "J. Mailata",
         "position": "OT",
-        "status": "Out"
-      },
-      {
-        "name": "D. Smith",
-        "position": "WR",
         "status": "Out"
       }
     ],
@@ -520,7 +520,7 @@
     ],
     "kickoff": "Sun, Jan 3, 2027 · 7:20 PM CT",
     "kickoffTs": 1799025600000,
-    "public": 74.8,
+    "public": 75.1,
     "injuriesA": [
       {
         "name": "A. Singleton",
@@ -557,7 +557,7 @@
     ],
     "kickoff": "Mon, Jan 4, 2027 · 7:15 PM CT",
     "kickoffTs": 1799111700000,
-    "public": 29.4
+    "public": 30.2
   },
   {
     "matchup": "BAL @ CIN",
@@ -587,7 +587,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -1.5,
+        "value": -1,
         "open": -5.5,
         "openTimestamp": 1798517206000
       }
@@ -604,7 +604,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -3,
+        "value": -3.5,
         "open": -3.5,
         "openTimestamp": 1798517206000
       }
@@ -621,7 +621,7 @@
     "lines": [
       {
         "book": "CBS",
-        "value": -11.5,
+        "value": -13.5,
         "open": 3.5,
         "openTimestamp": 1798517206000
       }
